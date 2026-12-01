@@ -43,6 +43,25 @@
   var status = $('[data-adv-status]');
   var nav = $('[data-adv-nav]');
   var current = 0;
+  var story = document.getElementById('adv-story');
+  function close() {
+    if (!story.classList.contains('is-open')) return;
+    story.classList.remove('is-open'); document.body.classList.remove('adv-locked');
+    if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+    var d = doors[current - 1]; if (d) d.focus();
+  }
+  $$('[data-adv-close]').forEach(function (b) { b.addEventListener('click', close); });
+  story.addEventListener('click', function (e) { if (e.target === story) close(); });
+  addEventListener('keydown', function (e) {
+    if (!story.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'Tab') { // keep focus inside the card
+      var f = $$('button, a[href]', story).filter(function (el) { return el.offsetParent !== null && !el.disabled; });
+      if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  });
 
   function paint() {
     doors.forEach(function (b) {
@@ -69,16 +88,15 @@
     if (!art) return;
     current = n;
     nav.hidden = false;
+    story.classList.add('is-open'); document.body.classList.add('adv-locked');
     $('[data-adv-prev]').disabled = n <= 1;
     $('[data-adv-next]').disabled = n >= Math.min(25, Math.max(today, 1)) || n >= 25;
     void art.offsetWidth; art.classList.add('is-revealed');
     if (history.replaceState) history.replaceState(null, '', '#day-' + n);
     paint();
+    story.scrollTop = 0;
     if (focus) {
-      setTimeout(function () {
-        art.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-        var h = art.querySelector('h2'); if (h) h.focus({ preventScroll: true });
-      }, reduce ? 0 : 750);
+      setTimeout(function () { var h = art.querySelector('h2'); if (h) h.focus({ preventScroll: true }); }, reduce ? 0 : 650);
     }
   }
 
@@ -102,6 +120,7 @@
   doors.forEach(function (b) { b.addEventListener('click', function () { open(+b.getAttribute('data-adv-door'), 'tap'); }); });
   $('[data-adv-prev]').addEventListener('click', function () { if (current > 1) open(current - 1); });
   $('[data-adv-next]').addEventListener('click', function () { if (current < 25) open(current + 1); });
+  story.setAttribute('role', 'dialog'); story.setAttribute('aria-modal', 'true');
   $('[data-adv-today]').addEventListener('click', function () { if (today) open(today); });
 
   // Color the star
@@ -209,7 +228,6 @@
   var start = m ? +m[1] : 0;
   if (start && start <= today) { if (opened.indexOf(start) < 0) opened.push(start); show(start, true); }
   else if (start > today && start <= 25) { status.textContent = 'Door ' + start + ' opens ' + dayName(start) + ', December ' + start + '. No peeking!'; }
-  else if (today && opened.indexOf(today) >= 0) show(today, false);
   else if (today) status.textContent = 'Door ' + today + ' is ready. Go on, open it.';
   else status.textContent = 'The doors start opening Tuesday, December 1.';
   paint();
