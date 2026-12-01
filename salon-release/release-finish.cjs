@@ -71,12 +71,36 @@ module.exports=function(out,review){
  map=map.replace(/<meta name="robots"[^>]*>/g,'');fs.writeFileSync(path.join(out,'site-map.html'),map);routes['site-map.html']={parent:'index.html',label:'Studio home',previous:null,next:null};
  const all=Object.keys(routes),utility=['404.html','welcome.html','offline.html','something-went-wobbly.html'];
  const discovery=`<section class="section discovery-note"><div class="wrap"><span class="eyebrow">CHRISTIAN CREATIVITY · SCRIPTURE FOR REAL LIFE</span><h2>Deep roots. Wild curiosity.</h2><p>Explore Christian devotions, Bible journaling, free Bible study guides, and small adventures in faith. Read a passage in context, make an honest response, try it in your day, and share when you want to.</p><a href="/creative-faith.html">A practical introduction to Christian creativity →</a> · <a href="/scripture-index.html">Find a passage in the Scripture index</a></div></section>`;
+ const launchMetadata={
+  'index.html':['Creative Bible Study for Real Life | Chaotic Sunshine','Read Scripture, make something that helps it stick, and try it in everyday life. Start with a short illustrated Bible lesson and a pen.'],
+  'soul-snack-01.html':['Romans 8:12–17 Devotional: Your Prayer Does Not Need a Cover Letter','Read Romans 8:12–17 and explore what Paul says about adoption, belonging, and honest prayer in this illustrated devotion by Amy Grace.'],
+  'freebies.html':['Free Printable Bible Study Guides | Chaotic Sunshine','Find free illustrated Bible study guides for Romans, Ruth, Advent, and more. Preview each guide and download the printable.'],
+  'subscribe.html':['Sunshine Mail: A Free Illustrated Faith Letter | Chaotic Sunshine','Read a sample of Sunshine Mail, Amy Grace’s free monthly illustrated letter with Scripture, an honest reflection, and something creative to try.']
+ };
+ function launchHead(html,file){
+  const metadata=launchMetadata[file];
+  if(!metadata)return html;
+  const [title,description]=metadata.map(esc);
+  return html.replace(/<title>[\s\S]*?<\/title>/,`<title>${title}</title>`)
+    .replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*"/g,(_,prefix)=>prefix+description+'"')
+    .replace(/(<meta (?:name|property)="(?:og:title|twitter:title)" content=")[^"]*"/g,(_,prefix)=>prefix+title+'"');
+ }
+ const featuredGuides=`<section class="section discovery-note"><div class="wrap"><h2>Start with a free study guide</h2><ul>
+ <li><a href="/fully-family">Fully Family</a> follows Romans 8 into belonging and honest prayer.</li>
+ <li><a href="/the-road-out-of-moab">The Road Out of Moab</a> explores Ruth and what it takes to begin again.</li>
+ <li><a href="/advent">O Come, All Ye Tired</a> gives you space to pause and reflect during Advent.</li>
+ </ul></div></section>`;
  for(const f of all){let s=read(f);s=s.replace(/(<nav aria-label="Main navigation">)[\s\S]*?<\/nav>/,(_,open)=>open+'<a href="/soul-snacks.html">Read</a><a href="/freebies.html">Free Library</a><a href="/subscribe.html">Sunshine Mail</a><a href="/site-map.html">Explore</a></nav>');s=s.replace('<body','<body data-section="'+routes[f].parent+'"');s=s.replace(/<meta name="robots"[^>]*>/g,'');if(review||utility.includes(f))s=s.replace('</head>',`<meta name="robots" content="${review?'noindex,nofollow':'noindex,follow'}"></head>`);
   if(f==='site-map.html'){s=s.replace('</head>','<meta name="description" content="Browse all Chaotic Sunshine devotions, free Bible study guides, creative practice rooms, and Sunshine Mail."><link rel="canonical" href="https://chaoticsunshine.com/site-map"></head>');}
   // Root-relative URLs and a base make recovery work even at /deeply/missing/page.
   if(utility.includes(f))s=s.replace(/(href|src)="(?![a-z]+:|\/|#)([^"]+)"/g,'$1="/$2"');
   if(f==='soul-snacks.html')s=s.replace('</main>',finder+'</main>');
   if(f==='index.html')s=s.replace('</main>',discovery+'</main>').replace('<a href="teaching-shelf.html">Browse teaching books</a>','<a href="site-map.html">Explore the studio</a>');
+  s=launchHead(s,f);
+  if(f==='freebies.html')s=s.replace('</main>',featuredGuides+'</main>');
+  if(f==='subscribe.html')s=s.replace('</main>','<section class="section discovery-note"><div class="wrap"><p><a href="/sunshine-mail-sample">Read a sample of Sunshine Mail</a></p></div></section></main>');
+  if(readings.includes(f))s=s.replace('</main>','<p class="wrap"><a href="/scripture-index">Find another reading by Bible passage</a></p></main>');
+  if(f==='soul-snack-01.html')s=s.replace('</main>',`<section class="section discovery-note"><div class="wrap"><h2>Try one honest sentence</h2><p>Read Romans 8:12–17. Paul calls the Spirit the Spirit of adoption and puts an intimate address to God on our lips. Write down something you would normally spend a minute explaining. Use that sentence to begin your prayer today.</p><p><a href="/creative-faith">Try the four-step creative Bible study</a> · <a href="/subscribe">Read more from Amy Grace in Sunshine Mail</a></p></div></section></main>`);
   if(!utility.includes(f)){const canonical='https://chaoticsunshine.com/'+(f==='index.html'?'':f.replace(/\.html$/,''));const title=s.match(/<title>([\s\S]*?)<\/title>/)?.[1],description=s.match(/<meta name="description" content="([^"]*)"/)?.[1];let count=0;s=s.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,(_,raw)=>{const g=JSON.parse(raw),graph=g['@graph']||[];for(const page of graph){if(['WebPage','CollectionPage','AboutPage'].includes(page['@type'])){page.name=title;page.description=description;page.url=canonical;}}count++;return '<script type="application/ld+json">'+JSON.stringify(g).replaceAll('<','\\u003c')+'</script>';});if(!count)s=s.replace('</head>','<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'WebPage','@id':canonical+'#webpage',name:title,description,url:canonical,inLanguage:'en-US'},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:'https://chaoticsunshine.com/'},{'@type':'ListItem',position:2,name:title,item:canonical}]}]})+'</script></head>');}
   // Original per-resource share cards: URLs are absolute and only emitted if the actual file ships.
   const key=f.replace(/\.html$/,'');
@@ -88,6 +112,8 @@ module.exports=function(out,review){
   }
   s=s.replace('</footer>','<p class="studio-help"><a href="/site-map#smart-search">Search the studio by topic or verse</a> · <a href="/something-went-wobbly.html">Something not working? A little help →</a></p></footer>');
   s=s.replace('</head>','<link rel="stylesheet" href="/release-navigation.css"></head>').replace('</main>','</main>'+nav(f)).replace('</body>','<script defer src="/release-navigation.js"></script><script defer src="/v4-public-sharing-runtime.js"></script></body>');
+  s=s.replace(/(<a\b[^>]*?\shref=")\/?([a-z0-9-]+\.html)(?=[?#"])/gi,(match,prefix,target)=>
+    all.includes(target)&&!utility.includes(target)?prefix+'/'+(target==='index.html'?'':target.slice(0,-5)):match);
   fs.writeFileSync(path.join(out,f),s);
  }
  const appFile=path.join(out,'app.js');fs.writeFileSync(appFile,"const CS_SERVER_JOURNEY=document.querySelector('.journey-navigation')?.outerHTML||'';\n"+read('app.js')+"\nif(CS_SERVER_JOURNEY&&!document.querySelector('.journey-navigation'))document.querySelector('main').insertAdjacentHTML('afterend',CS_SERVER_JOURNEY);\n");
