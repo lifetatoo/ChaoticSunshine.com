@@ -12,15 +12,17 @@ module.exports = function adventCalendar(out) {
   const year = data.year;
   const weekday = n => new Date(Date.UTC(year, 11, n)).toLocaleDateString('en-US', { weekday: 'long', timeZone: 'UTC' });
   const colors = ['teal', 'pink', 'sapphire', 'peacock', 'pink', 'teal', 'peacock', 'sapphire', 'teal', 'sapphire', 'pink', 'peacock', 'sapphire', 'teal', 'pink', 'peacock', 'teal', 'pink', 'sapphire', 'peacock', 'pink', 'sapphire', 'teal', 'peacock', 'gold'];
-  const shapes = ['arch', 'square', 'round', 'square', 'arch', 'square', 'round', 'arch', 'square', 'arch', 'round', 'square', 'arch', 'square', 'round', 'arch', 'square', 'arch', 'round', 'square', 'arch', 'round', 'square', 'arch', 'star'];
   const gateway = ref => 'https://www.biblegateway.com/passage/?search=' + encodeURIComponent(ref) + '&version=NIV';
   const g = data.gatherings;
 
+  const doorStar = '<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 4l12.6 29.4 31.9 2.9-24.2 21 7.3 31.2L50 72.1 22.4 88.5l7.3-31.2-24.2-21 31.9-2.9z"/></svg>';
+  const snippet = v => { const t = String(v).replace(/^["“]|["”]$/g, '').split(/(?<=[.;!?])\s/)[0]; if (t.length <= 70) return t; const cut = t.slice(0, 66); return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…'; };
   const doors = data.days.map(d => {
-    const n = d.day;
-    return `<li class="adv-slot adv-${shapes[n - 1]}"><button type="button" class="adv-door adv-${colors[n - 1]}" data-adv-door="${n}" aria-label="Door ${n}: ${esc(weekday(n))}, December ${n}" aria-controls="day-${n}">` +
-      `<span class="adv-door-inside" aria-hidden="true"><span class="adv-peek">${esc(d.margin || d.title)}</span></span>` +
-      `<span class="adv-door-front" aria-hidden="true"><span class="adv-wreath"></span><span class="adv-num">${n}</span><span class="adv-knob"></span></span></button></li>`;
+    const n = d.day, nn = String(n).padStart(2, '0');
+    return `<li class="adv-slot"><button type="button" class="adv-door adv-${colors[n - 1]}" data-adv-door="${n}" aria-label="Door ${n}: ${esc(weekday(n))}, December ${n}" aria-controls="day-${n}">` +
+      `<span class="adv-door-inside" aria-hidden="true"><span class="adv-in-title">${esc(d.title)}</span><span class="adv-in-verse">“${esc(snippet(d.verse))}”</span><span class="adv-in-ref">${esc(d.ref)}</span></span>` +
+      `<span class="adv-door-front" aria-hidden="true"><img src="assets/advent-door-${nn}.webp" alt="" width="430" height="448" decoding="async"${n > 10 ? ' loading="lazy"' : ''}></span>` +
+      `<span class="adv-star-badge" data-adv-star="${n}" aria-hidden="true">${doorStar}<span class="adv-star-num">${n}</span></span></button></li>`;
   }).join('');
 
   function gathering(n) {
@@ -50,11 +52,10 @@ module.exports = function adventCalendar(out) {
       `<div class="adv-delight"><p class="adv-delight-tag">Surprise! Today's Christmas delight</p><p class="adv-delight-text">${esc(d.delight)}</p></div>` +
       gathering(n) +
       `<div class="adv-pass"><h3>Pass it on</h3><p class="adv-pass-line">“${esc(d.passOn)}”</p><div class="adv-pass-actions"><button type="button" class="adv-btn" data-adv-copy="${esc(passText)}">Copy it for a tired friend</button><a class="adv-btn adv-btn-quiet" href="sms:?&amp;body=${encodeURIComponent(passText)}">Text it</a></div></div>` +
-      `<div class="adv-done"><button type="button" class="adv-btn adv-star-btn" data-adv-done="${n}" aria-pressed="false"><span aria-hidden="true">★</span> <span class="adv-done-label">Color today's star</span></button><span class="adv-done-note">Color me when you're done.</span></div>` +
+      `<div class="adv-done"><button type="button" class="adv-btn adv-star-btn" data-adv-done="${n}" aria-pressed="false"><span aria-hidden="true">★</span> <span class="adv-done-label">Color this door's star</span></button><span class="adv-done-note">Color me when you're done.</span></div>` +
       `</article>`;
   }).join('');
 
-  const stars = Array.from({ length: 25 }, (_, i) => `<li><span class="adv-trk-star${i === 24 ? ' adv-trk-big' : ''}" data-adv-star="${i + 1}" title="Day ${i + 1}">★</span><span class="adv-trk-n">${i + 1}</span></li>`).join('');
   const bulbs = Array.from({ length: 22 }, (_, i) => `<span class="adv-bulb" style="--i:${i}"></span>`).join('');
 
   const calendar = `<div class="adv-page" data-adv-year="${year}">` +
@@ -66,11 +67,10 @@ module.exports = function adventCalendar(out) {
     `</div></section>` +
     `<section class="adv-wall" aria-labelledby="adv-wall-title"><div class="wrap"><h2 id="adv-wall-title" class="adv-wall-title">Open today's door</h2>` +
     `<ol class="adv-doors">${doors}</ol>` +
-    `<p class="adv-status" data-adv-status role="status" aria-live="polite"></p>` +
-    `<p class="adv-hint">Missed a day? Every past door stays open, and so does your permission slip to skip without guilt. Future doors stay shut until their morning. No peeking.</p></div></section>` +
+    `<p class="adv-status" data-adv-status role="status" aria-live="polite"></p><p class="adv-trk-count" data-adv-trk aria-live="polite"></p>` +
+    `<p class="adv-hint">Read a door, then color its star. Missed a day? Every past door stays open, and so does your permission slip to skip without guilt. Future doors stay shut until their morning. No peeking.</p></div></section>` +
     `<section class="adv-story" id="adv-story" aria-label="Today's devotion"><div class="wrap">${articles}` +
     `<nav class="adv-nav" aria-label="Move between doors" data-adv-nav hidden><button type="button" class="adv-btn adv-btn-quiet" data-adv-prev>← Previous door</button><button type="button" class="adv-btn" data-adv-today>Today's door</button><button type="button" class="adv-btn adv-btn-quiet" data-adv-next>Next door →</button><a class="adv-btn adv-btn-quiet" href="#adv-wall-title">All 25 doors</a></nav></div></section>` +
-    `<section class="adv-tracker" aria-labelledby="adv-trk-title"><div class="wrap"><h2 id="adv-trk-title">Your Advent tracker</h2><p>Color one star each day you read. Missed some? Color them when you catch up. The Christmas star is extra big, because it's a party.</p><ol class="adv-stars">${stars}</ol><p class="adv-trk-count" data-adv-trk aria-live="polite"></p></div></section>` +
     `</div>`;
 
   let html = fs.readFileSync(file, 'utf8');
