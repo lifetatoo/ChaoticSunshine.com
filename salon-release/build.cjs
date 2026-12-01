@@ -105,3 +105,5 @@ require("./build-unified-search.cjs")(out);
 fs.writeFileSync(path.join(out,'v4-public-sharing-runtime.js'),socialCode);
 
 
+
+require("./journal/build.cjs")(out,review);
