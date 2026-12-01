@@ -6,6 +6,7 @@ module.exports=function(out,review){
  const pages=fs.readdirSync(out).filter(f=>f.endsWith('.html')&&f!=='phone.html');
  const meta={};for(const f of pages){const s=read(f);meta[f]={title:s.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1].replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()||f};}
  const guides=require('../source/content-library/products.json').map(x=>x.slug+'.html');
+ const products=require('./studio-products.json').map(product=>product.slug+'.html');
  const teachings=require('../source/teaching-illustrations.json').items.map(x=>'teaching-'+x.slug+'.html');
  const readings=Array.from({length:90},(_,i)=>'soul-snack-'+String(i+1).padStart(2,'0')+'.html');
  const shareCards=require('../source/assets/26-share-cards/manifest.json');
@@ -17,6 +18,7 @@ module.exports=function(out,review){
  for(const f of pages){let group=rooms,parent='index.html',label='Studio home';
   if(readings.includes(f)){group=readings;parent='soul-snacks.html';label='All 90 readings';}
   else if(guides.includes(f)){group=guides;parent='freebies.html';label='Back to the library';}
+  else if(products.includes(f)){group=products;parent='products.html';label='Studio catalog';}
   else if(teachings.includes(f)){group=teachings;parent='teaching-shelf.html';label='Back to the teaching shelf';}
   else if(flow.includes(f)){group=flow;parent='soul-snacks.html';label='Read · Make · Try · Share';}
   const i=group.indexOf(f);routes[f]={parent,label,previous:i>0?group[i-1]:null,next:i>=0&&i<group.length-1?group[i+1]:null};
@@ -40,6 +42,7 @@ module.exports=function(out,review){
   directoryGroup('Free Library','Pick a free guide for the time and subject you have.',[
    ['freebies.html','Open the Little Free Library']
   ],index('All free study guides',guides)),
+  directoryGroup('Studio catalog','Browse printable planners and journals from the studio.',[['products.html','Browse the studio catalog'],...products.map(f=>[f,meta[f].title])]),
   directoryGroup('Go deeper or lead a group','Find illustrated teaching pages and something to discuss together.',[
    ['teaching-shelf.html','Browse the Teaching Shelf'],['table-talks-guide.html','Use the Table Talks group guide']
   ],index('All illustrated teachings',teachings)),

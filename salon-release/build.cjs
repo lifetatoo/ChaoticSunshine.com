@@ -99,6 +99,7 @@ fs.writeFileSync(path.join(out,'app.js'),app.replace('\nrender();\n','\n'+librar
 const phoneCode=fs.readFileSync(path.join(__dirname,'mobile-navigation.js'),'utf8');
 fs.appendFileSync(path.join(out,'app.js'),'\n'+phoneCode);fs.appendFileSync(path.join(out,'site-navigation.js'),'\n'+phoneCode);
 
+require("./studio-products.cjs")(out,shell);
 require("./release-finish.cjs")(out,review);
 require("./build-unified-search.cjs")(out);
 // Every generated HTML route (including legacy guide and teaching detail pages) shares the same public-only controls.
