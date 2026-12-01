@@ -35,10 +35,10 @@ async function main(){
   assert.equal(await page.locator('main h1').count(),1);
   if(profile.width<=620){
    assert.equal(await page.locator('.phone-tab-bar a').count(),4);
-   assert.equal(await page.locator('.phone-tab-bar a[href="site-map.html"]').count(),1);
+   assert.equal(await page.locator('.phone-tab-bar a:is([href="site-map.html"],[href="/site-map"])').count(),1);
   } else assert.equal(await page.locator('.permanent-menu a').count(),4);
-  await page.locator(profile.width<=620?'.phone-tab-bar a[href="freebies.html"]':'.permanent-menu a[href="freebies.html"]').click();
-  assert.ok(page.url().endsWith('/freebies.html'));
+  await page.locator(profile.width<=620?'.phone-tab-bar a:is([href="freebies.html"],[href="/freebies"])':'.permanent-menu a:is([href="freebies.html"],[href="/freebies"])').click();
+  assert.ok(/\/freebies(\.html)?$/.test(page.url()));
  });
  add('U02','Devotional reader and next-page navigation',async(page)=>{
   await open(page,'soul-snack-01.html');
@@ -47,8 +47,8 @@ async function main(){
   assert.equal(await page.locator('#reading-toggle').getAttribute('aria-pressed'),'true');
   await page.locator('#reading-toggle').click();
   assert.equal(await page.locator('#reading-toggle').getAttribute('aria-pressed'),'false');
-  await page.locator('a[href^="soul-snack-02.html"]').first().click();
-  assert.ok(page.url().includes('soul-snack-02.html'));
+  await page.locator('a:is([href^="soul-snack-02.html"],[href^="/soul-snack-02"])').first().click();
+  assert.ok(/\/soul-snack-02(\.html)?(#|$)/.test(page.url()));
   assert.ok((await page.locator('main').innerText()).length>300);
  });
  add('U03','Library doors, search and empty result',async(page)=>{

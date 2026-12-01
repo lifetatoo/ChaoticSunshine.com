@@ -255,7 +255,15 @@ module.exports = function seoFinish(out, review) {
   function bundle(html) {
     const headEnd = html.indexOf('</head>');
     const head = html.slice(0, headEnd);
-    const links = [...head.matchAll(/<link rel="stylesheet" href="([^"]+)">/g)].filter(m => !/^https?:/.test(m[1]));
+    // Only the first unbroken run of local stylesheets is combined, so the cascade order
+    // against any inline <style> or later stylesheet stays exactly as before.
+    const all = [...head.matchAll(/<link rel="stylesheet" href="([^"]+)">/g)];
+    const links = [];
+    for (const m of all) {
+      if (/^https?:/.test(m[1])) break;
+      if (links.length) { const prev = links[links.length - 1]; if (head.slice(prev.index + prev[0].length, m.index).trim()) break; }
+      links.push(m);
+    }
     if (links.length < 2) return html;
     const key = links.map(m => m[1]).join('|');
     if (!bundles.has(key)) {
