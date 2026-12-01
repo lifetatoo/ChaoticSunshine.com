@@ -1,0 +1,1 @@
+document.querySelectorAll('.sj-filters button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.filter;document.querySelectorAll('.sj-filters button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.sj-card').forEach(c=>c.hidden=f!=='All'&&c.dataset.category!==f)}));
