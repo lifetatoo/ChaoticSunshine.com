@@ -106,3 +106,6 @@ require("./build-unified-search.cjs")(out);
 fs.writeFileSync(path.join(out,'v4-public-sharing-runtime.js'),socialCode);
 
 
+
+// Search titles, clean links, page text, structured data, image and stylesheet finishing. Must run last.
+require("./seo-finish.cjs")(out,review);

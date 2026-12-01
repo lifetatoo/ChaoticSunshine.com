@@ -1,0 +1,411 @@
+{
+  "_note": "Search titles and descriptions, reviewed by Amy. Applied by seo-finish.cjs after every build. Titles aim for 60 characters or fewer, descriptions for 120 to 160. Devotion titles (soul-snack-XX) are generated from the devotion title plus its Bible passage; add an entry here to override one.",
+  "seasonal": {
+    "until": "2026-12-26",
+    "href": "/advent",
+    "text": "Advent is here. O Come, All Ye Tired: a free 25-day guide for the woman running Christmas on fumes →"
+  },
+  "profiles": [],
+  "_profiles_note": "Add public profile links here to connect Amy Grace and Chaotic Sunshine to them, e.g. {\"label\":\"Instagram\",\"url\":\"https://www.instagram.com/...\",\"who\":\"brand\"}. who = person, brand, or both.",
+  "pages": {
+    "advent": {
+      "title": "O Come, All Ye Tired: Free Advent Devotional Printable 2026",
+      "description": "A free 25-day Advent devotional for the woman running Christmas on fumes. Five-minute readings, real snacks, and permission to skip a day."
+    },
+    "about": {
+      "description": "Meet Amy Grace, the writer and illustrator behind Chaotic Sunshine: honest stories, everyday faith, free Bible guides, and two very helpful doodles."
+    },
+    "for-stop-auditioning": {
+      "title": "Bible Verses When You Feel You Have to Earn God's Love",
+      "description": "Tired of auditioning for love? Short devotions on belonging without earning, each with a Bible passage, an honest reflection, and one small practice.",
+      "verseHeading": "Bible verses for when you feel you have to earn God's love",
+      "answer": "You don't earn your place with God. Romans 8:15 says you received the Spirit of adoption, Ephesians 1:4 says you were chosen before the world began, and Luke 15 shows a father running to a son who hadn't finished his apology. Start with any passage below. Each one has a short devotion and one small thing to try."
+    },
+    "for-old-labels": {
+      "title": "Bible Verses About Identity in Christ and Old Labels",
+      "description": "The names you were given, the ones you gave yourself, and who God says you are. Short devotions on identity in Christ, each with a passage and a practice.",
+      "verseHeading": "Bible verses about identity in Christ",
+      "answer": "God speaks first about who you are. Isaiah 43:1 says He has called you by name, 2 Corinthians 5:17 says the old has gone, and 1 Peter 2:9 calls you chosen and God's own possession. Each passage below has a short devotion that sets an old label beside what God actually says."
+    },
+    "for-too-many-tabs": {
+      "title": "Bible Verses for Overthinking and Anxious Thoughts",
+      "description": "For the spirals, the what-ifs, and the thought that won't take a hint. Short devotions on overthinking and worry, each with a Bible passage and a practice.",
+      "verseHeading": "Bible verses for overthinking and anxious thoughts",
+      "answer": "When your thoughts won't stop spinning, start with Romans 12:2 on renewing your mind, 2 Corinthians 10:5 on taking thoughts captive, and Philippians 4:8 on what to think about instead. Each passage below links to a one to three minute devotion with one question and one small practice."
+    },
+    "for-the-replay": {
+      "title": "Bible Verses for Shame and Receiving God's Forgiveness",
+      "description": "For the mistake you keep replaying and the grace you're still learning to receive. Short devotions on shame and forgiveness, each built on a Bible passage.",
+      "verseHeading": "Bible verses for shame and receiving forgiveness",
+      "answer": "Romans 8:1 says there is now no condemnation for those in Christ Jesus. Psalm 103:12 says God removes our sin as far as the east is from the west, and John 21 shows Jesus restoring Peter after his worst night. Each passage below has a short devotion for the moment the replay starts again."
+    },
+    "for-something-to-give": {
+      "title": "Bible Verses About Using Your Gifts and Finding Purpose",
+      "description": "For the gift you keep downplaying and the good you're afraid to try. Short devotions on purpose and courage, with Moses, Gideon, Deborah and Mary.",
+      "verseHeading": "Bible verses about using your gifts",
+      "answer": "Romans 12:6 says we have different gifts according to the grace given to us, and 2 Timothy 1:6 says to fan your gift into flame. God called Moses, Gideon and Jeremiah while each one was still explaining why he wasn't the right person. Each passage below has a short devotion and one brave, small step."
+    },
+    "for-room-for-me": {
+      "title": "Bible Verses About Friendship, Loneliness, and Welcome",
+      "description": "A full group chat and nobody to call? Short devotions on friendship, belonging, and making room at the table, each with a Bible passage and a practice.",
+      "verseHeading": "Bible verses about friendship and loneliness",
+      "answer": "In 2 Samuel 9, King David sets a permanent place at his table for Mephibosheth. Psalm 23 says God prepares a table for you, and in John 15:15 Jesus calls His followers friends. Each passage below has a short devotion about being welcomed and making room for someone else."
+    },
+    "for-cranky-yes": {
+      "title": "Bible Verses for People Pleasers: Honest Yes, Kind No",
+      "description": "When your yes is starting to sound cranky. Short devotions on people pleasing, honest answers, and healthy limits, each built on a Bible passage.",
+      "verseHeading": "Bible verses for people pleasers",
+      "answer": "Proverbs 29:25 says the fear of man is a snare, and Galatians 1:10 asks whose approval you're really working for. In Matthew 5:37, Jesus says to let your yes be yes and your no be no, and in Mark 1:38 He leaves a crowd that wanted more. Each passage below has a short devotion and one kind, honest practice."
+    },
+    "for-quiet-growth": {
+      "title": "Bible Verses for Weariness, Rest, and Long Waits",
+      "description": "I'm tired. Is anything growing? Short devotions on rest, waiting, and staying rooted, from Ruth, Hannah, Anna, and Elijah under the broom tree.",
+      "verseHeading": "Bible verses for weariness and long waits",
+      "answer": "John 15:5 says the branch bears fruit by staying connected to the vine, not by straining. Galatians 6:9 says not to grow weary in doing good, and in 1 Kings 19 God answers Elijah's exhaustion with food and sleep before anything else. Each passage below has a short devotion for a tired season."
+    },
+    "for-something-steady": {
+      "title": "Bible Verses for Uncertainty and Change: Something Steady",
+      "description": "Everything keeps changing and you need something steady. Short devotions on courage and uncertainty from Psalm 46, Psalm 62, and the house built on rock.",
+      "verseHeading": "Bible verses for uncertainty and change",
+      "answer": "Psalm 46:1 says God is our refuge and strength, an ever-present help in trouble. Psalm 62:2 calls Him a rock and a fortress, and Matthew 7:24 describes the house that stands because it was built on rock. Each passage below has a short devotion for the shaky days."
+    },
+    "before-the-first-mountain": {
+      "title": "Before the First Mountain: Free Ephesians 1 Bible Study",
+      "description": "By 7 a.m. you're keeping score. God settled it before time began. A free illustrated Bible study on Ephesians 1:3-8, with a printable PDF."
+    },
+    "beloved-first": {
+      "title": "Beloved First: Matthew 3 Bible Study | Free Printable",
+      "description": "Beloved first. To-do list second. A free illustrated Bible study on Matthew 3:13-17 and identity before activity, with a printable PDF."
+    },
+    "fully-family": {
+      "title": "Fully Family: Romans 8 Bible Study on Adoption | Free PDF",
+      "description": "\"Father\" sticks in your throat? The papers are signed. A free illustrated Bible study on Romans 8:12-17 and adoption into God's family."
+    },
+    "he-sings-over-you": {
+      "title": "He Sings Over You: Zephaniah 3:17 Bible Study | Free PDF",
+      "description": "If you picture God with His arms crossed, this one's for you. A free illustrated Bible study on Zephaniah 3:14-17 and God's delight in you."
+    },
+    "heir-not-hired": {
+      "title": "Heir, Not Hired: Galatians 4 Bible Study | Free Printable",
+      "description": "You live on an inheritance. You can stop clocking in. A free illustrated Bible study on Galatians 4:1-7 and living as God's child, not His employee."
+    },
+    "the-daughter-who-stayed": {
+      "title": "The Daughter Who Stayed: Older Brother Bible Study, Luke 15",
+      "description": "You never left. Everything He has is already yours. A free Bible study on the older brother in Luke 15:25-32, resentment, and receiving grace."
+    },
+    "the-father-who-runs": {
+      "title": "The Father Who Runs: Prodigal Son Bible Study, Luke 15",
+      "description": "Still rehearsing your apology speech? He's already halfway down the road. A free illustrated Bible study on the prodigal son in Luke 15:11-24."
+    },
+    "the-road-out-of-moab": {
+      "title": "The Road Out of Moab: Free Ruth 1 Bible Study for Women",
+      "description": "For cycle breakers. Ruth walked into Jesus' family tree. Your turn. A free illustrated Bible study on Ruth 1:1-18 with a printable PDF."
+    },
+    "seconds-please": {
+      "title": "Seconds, Please: Thanksgiving Table Reader | Free Printable"
+    },
+    "table-talks-guide": {
+      "title": "Table Talks: Christian Friendship Questions | Free Guide",
+      "description": "Tired of friendships stuck on \"how was your week?\" Free conversation questions for Christian friends and small groups, built on Romans 12:9-18."
+    },
+    "community-guidelines": {
+      "description": "How we talk with each other at Chaotic Sunshine: kindness, honest questions, and room to listen when you respond to a devotion or a free guide."
+    },
+    "identity-belonging": {
+      "description": "For the days you're tired of earning love. Devotions and free Bible guides on identity and belonging in Christ, from Romans 8 to Galatians 4."
+    },
+    "prayer-trust": {
+      "description": "Bring the question you keep editing out of your prayers. Short devotions and free Bible studies on honest prayer and trusting God on hard days."
+    },
+    "rest-rootedness": {
+      "description": "For tired bodies, long waits, and one more ordinary day. Short devotions and free Bible guides on rest, patience, and staying rooted in God."
+    },
+    "scripture-index": {
+      "description": "Find a devotion by Bible passage, title, or the question you're carrying. An index of all 90 Soul Snacks devotions, sorted by book and passage."
+    },
+    "pray-when-you-feel-unworthy": {
+      "description": "How do you pray when you feel unworthy? A closer look at Romans 8:12-17, where prayer starts with belonging instead of a cover letter."
+    },
+    "taking-thoughts-captive": {
+      "description": "What does it mean to take every thought captive? Read 2 Corinthians 10:3-5 in context, then try three steps: notice it, name it, replace it."
+    },
+    "when-you-are-exhausted": {
+      "description": "What can Elijah teach us when we're exhausted? Read 1 Kings 19:1-9, where God's first care for a worn-out prophet is food and sleep."
+    },
+    "teaching-shelf": {
+      "title": "Teaching Shelf: Free Illustrated Bible Teaching Pages",
+      "description": "Nine original illustrated Bible teaching pages with free printable PDFs: lament, thought-checking, identity, and a 90-day map. Keep one by your Bible."
+    },
+    "start": {
+      "description": "Browse Christian devotions by topic: nine illustrated paths into Scripture for worry, shame, rest, friendship and more, with a free reading for today."
+    },
+    "side-quests": {
+      "description": "24 creative side quests and joy missions for ordinary life: tiny adventures, acts of kindness, and beauty hunts, with field notes to print and keep."
+    },
+    "soul-snacks": {
+      "description": "Free short devotionals for women: 90 illustrated Soul Snacks, each with a Bible passage, an honest reflection, and a small practice to try today."
+    },
+    "privacy": {
+      "title": "Privacy Notice | Chaotic Sunshine",
+      "description": "A little clarity about your information: what Chaotic Sunshine saves in your browser, how Sunshine Mail signup works, and how to reach Amy Grace."
+    },
+    "resource-permissions": {
+      "description": "How you can use Chaotic Sunshine guides and illustrations: free for personal reading, study, and printing. Keep the author credit and Scripture notes."
+    },
+    "teaching-a-hard-day-still-counts": {
+      "title": "A Hard Day Still Counts: Three Steps | Free Teaching Page"
+    },
+    "teaching-journey-days-01-50": {
+      "title": "Nine Movements, One Aim: Days 1-50 | Free Teaching Page"
+    },
+    "teaching-journey-days-51-90": {
+      "title": "Nine Movements, One Aim: Days 51-90 | Free Teaching Page"
+    },
+    "teaching-check-its-id": {
+      "title": "Check Its ID: 2 Corinthians 10:5 Thought Check | Free PDF"
+    },
+    "teaching-when-it-still-hurts": {
+      "title": "When It Still Hurts: Lament from Psalm 13 | Free Printable"
+    },
+    "teaching-hired-help-or-heir": {
+      "title": "Hired Help or Heir? Galatians 4:7 Teaching Page | Free PDF"
+    },
+    "teaching-beloved-then-sent": {
+      "title": "Beloved, Then Sent: Matthew 3:17 Teaching Page | Free PDF"
+    },
+    "teaching-lie-and-truth-ledger": {
+      "title": "The Lie and Truth Ledger: A Bible Journaling Page | Free PDF"
+    },
+    "teaching-five-tools": {
+      "title": "Five Tools for 90 Days of Spiritual Growth | Free PDF"
+    }
+  },
+  "teaching": {
+    "teaching-journey-days-01-50": {
+      "steps": [
+        [
+          "Beloved First (days 1-10)",
+          "From earning love to receiving it."
+        ],
+        [
+          "Called by Name (days 11-20)",
+          "From borrowed labels to God-given identity."
+        ],
+        [
+          "Closing the Gap (days 21-30)",
+          "From knowing truth to trusting it."
+        ],
+        [
+          "Released (days 31-40)",
+          "From shame and striving to grace."
+        ],
+        [
+          "True Humility (days 41-50)",
+          "From insecurity to wholehearted obedience."
+        ]
+      ],
+      "note": "Roots grow underground. Keep coming back.",
+      "questions": [
+        "Which of these five movements describes the season you're in right now?",
+        "What would \"from\" and \"to\" look like in one ordinary day this week?"
+      ]
+    },
+    "teaching-journey-days-51-90": {
+      "steps": [
+        [
+          "A Seat at the Table (days 51-60)",
+          "From apologizing for space to receiving your place."
+        ],
+        [
+          "Your Yes and Your No (days 61-70)",
+          "From fear of people to fear of the Lord."
+        ],
+        [
+          "Staying Power (days 71-80)",
+          "From starting over to abiding."
+        ],
+        [
+          "Unshakeable (days 81-90)",
+          "From managing fear to standing firm."
+        ]
+      ],
+      "note": "A rooted woman gets sent.",
+      "questions": [
+        "Which movement feels hardest to imagine for yourself, and why?",
+        "Who could you invite to walk the last 40 days with you?"
+      ]
+    },
+    "teaching-a-hard-day-still-counts": {
+      "intro": "On hard days, this counts as a full day.",
+      "steps": [
+        [
+          "Anchor",
+          "One verse to carry all day. Put it on a card or your lock screen."
+        ],
+        [
+          "God here",
+          "Notice what the passage shows you about God."
+        ],
+        [
+          "Pray",
+          "One honest sentence counts."
+        ]
+      ],
+      "note": "Showing up tired is still showing up.",
+      "questions": [
+        "What verse could you carry through tomorrow if it's a hard one?",
+        "What would one honest sentence to God sound like today?"
+      ]
+    },
+    "teaching-five-tools": {
+      "intro": "Five tools to see growth that happens underground.",
+      "steps": [
+        [
+          "Rooted Self-Check",
+          "Rate it on day 1, day 45, and day 90."
+        ],
+        [
+          "Lie and Truth Ledger",
+          "The lie on the left, the verse on the right."
+        ],
+        [
+          "Sealed letters",
+          "On day 1 you write to day-90 you."
+        ],
+        [
+          "Selah pages",
+          "A pause after every seventh day."
+        ],
+        [
+          "Tracker and memory cards",
+          "90 leaves and nine verse cards."
+        ]
+      ],
+      "note": "Watch the roots go down.",
+      "questions": [
+        "Which tool would you actually use this week?",
+        "What would you want to tell yourself 90 days from now?"
+      ]
+    },
+    "teaching-when-it-still-hurts": {
+      "intro": "Lament in four honest steps, following the shape of Psalm 13.",
+      "steps": [
+        [
+          "Address God",
+          "Use a name for God that fits today."
+        ],
+        [
+          "Name the pain",
+          "Tell Him exactly what hurts."
+        ],
+        [
+          "Ask",
+          "Say plainly what you want Him to do."
+        ],
+        [
+          "Choose trust",
+          "End where the psalms end."
+        ]
+      ],
+      "verse": [
+        "But I trust in your unfailing love; my heart rejoices in your salvation.",
+        "Psalm 13:5, NIV"
+      ],
+      "note": "Say it even if you do not feel it yet.",
+      "questions": [
+        "Which of the four steps is hardest for you to say out loud?",
+        "What name for God fits the day you're having?"
+      ]
+    },
+    "teaching-check-its-id": {
+      "intro": "2 Corinthians 10:5 in three steps. Thoughts are not facts just because they feel familiar.",
+      "steps": [
+        [
+          "Notice it",
+          "Catch the thought as it walks in. Example: \"God is disappointed in me.\""
+        ],
+        [
+          "Name it",
+          "Does it agree with what God says?"
+        ],
+        [
+          "Replace it",
+          "Answer it with His truth."
+        ]
+      ],
+      "verse": [
+        "He will take great delight in you; in his love he will no longer rebuke you.",
+        "Zephaniah 3:17, NIV"
+      ],
+      "questions": [
+        "What thought walked in today without showing ID?",
+        "Which verse answers it?"
+      ]
+    },
+    "teaching-lie-and-truth-ledger": {
+      "intro": "The lie on the left. The verse on the right.",
+      "pairs": [
+        [
+          "I have to earn it.",
+          "For he chose us in him before the creation of the world.",
+          "Ephesians 1:4, NIV"
+        ],
+        [
+          "God is disappointed in me.",
+          "He will take great delight in you.",
+          "Zephaniah 3:17, NIV"
+        ],
+        [
+          "Old labels decide who I am.",
+          "I have summoned you by name; you are mine.",
+          "Isaiah 43:1, NIV"
+        ]
+      ],
+      "note": "Catch one lie this week.",
+      "questions": [
+        "What lie would you write on the left side of your own ledger?",
+        "Which verse belongs beside it?"
+      ]
+    },
+    "teaching-hired-help-or-heir": {
+      "intro": "Same house. Two ways to live in it.",
+      "steps": [
+        [
+          "The employee asks",
+          "\"What do I have to do to get paid?\" Lives on wages."
+        ],
+        [
+          "The heir asks",
+          "\"What has my Father given me, and how do I steward it?\" Lives on an inheritance."
+        ]
+      ],
+      "verse": [
+        "So you are no longer a slave, but God's child; and since you are his child, God has made you also an heir.",
+        "Galatians 4:7, NIV"
+      ],
+      "note": "Pray like an heir today.",
+      "questions": [
+        "Where are you still working for wages with God?",
+        "What would it look like to steward something He has already given you?"
+      ]
+    },
+    "teaching-beloved-then-sent": {
+      "intro": "The order matters.",
+      "steps": [
+        [
+          "Beloved",
+          "\"This is my Son, whom I love; with him I am well pleased.\" (Matthew 3:17, NIV) He had not preached one sermon yet."
+        ],
+        [
+          "Sent",
+          "When the order holds, service becomes an overflow."
+        ]
+      ],
+      "note": "60 seconds of His delight before the to-do list.",
+      "questions": [
+        "What usually comes first in your morning, the to-do list or His delight?",
+        "What would change if you served from overflow instead of proving?"
+      ]
+    }
+  }
+}
