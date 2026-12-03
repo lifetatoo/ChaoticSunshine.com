@@ -37,9 +37,9 @@ body{margin:0;background:#fffaf0}
 .mast{background:url(${src}/header-art.png) center top/cover no-repeat #fffaf0}
 .foot{height:300px;background:url(${src}/footer-art.png) center bottom/cover no-repeat #fffaf0}
 .sign{height:150px}
-.sign .a{position:absolute;left:40px;top:14px;font:400 36px/1 Hand;color:#0e8c8c}
+.sign .a{position:absolute;left:40px;top:8px;font:400 46px/1 Hand;color:#0e8c8c}
 .sign .b{position:absolute;left:40px;top:56px;font:400 60px/1 Marker;color:#b0246b}
-.sign .h{position:absolute;left:190px;top:66px;font:44px/1 serif;color:#d6337f}
+.sign .h{position:absolute;left:190px;top:50px}
 `;
 const bands = [
   ['band-1-letter', 'pink', '1', 'The letter', 'Thoughtful devotions for messy, beautiful days'],
@@ -50,7 +50,7 @@ const bands = [
 const html = `<!doctype html><style>${css}</style>
 <div class="shot mast" id="masthead"><div class="edge"></div><img src="${assets}/wordmark.webp"><br><div class="t">Sunshine Mail<span>✷</span></div></div>
 ${bands.map(([id, c, n, l, k]) => `<div class="shot band ${c}" id="${id}"><div class="paint"></div><div class="tape ${['r t-gold','l t-pink','r t-mint','l t-plum'][Number(n)-1]}"></div><div class="num">${n}</div><div class="lab">${l}</div><div class="kick">${k}</div></div>`).join('')}
-<div class="shot foot" id="footer-art"></div><div class="shot sign" id="signoff"><div class="a">Till next time,</div><div class="b">Amy</div><div class="h">♡</div></div>`;
+<div class="shot foot" id="footer-art"></div><div class="shot sign" id="signoff"><div class="a">Till next time,</div><div class="b">Amy</div><div class="h"><svg viewBox="-24 -32 48 84" width="40" height="70" aria-hidden="true"><path d="M0 50 V-2" stroke="#0b5d4a" stroke-width="3.5" fill="none"/><path d="M0 30 c-14 -3 -20 -12 -18 -20 c11 2 17 9 18 20z M0 40 c14 -3 20 -12 18 -20 c-11 2 -17 9 -18 20z" fill="#1c8a6a"/><circle cx="0" cy="-14" r="7.5" fill="#e0a526"/><g fill="#b0246b"><ellipse cx="0" cy="-27" rx="5.5" ry="8"/><ellipse cx="12" cy="-18" rx="5.5" ry="8" transform="rotate(72 12 -18)"/><ellipse cx="8" cy="-3" rx="5.5" ry="8" transform="rotate(144 8 -3)"/><ellipse cx="-8" cy="-3" rx="5.5" ry="8" transform="rotate(216 -8 -3)"/><ellipse cx="-12" cy="-18" rx="5.5" ry="8" transform="rotate(288 -12 -18)"/></g></svg></div></div>`;
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome' });
   const p = await b.newPage({ viewport: { width: 640, height: 1200 }, deviceScaleFactor: 2 });
