@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="x-apple-disable-message-reformatting">
+<title>Sunshine Mail</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;1,400&family=Jost:wght@400;700&display=swap" rel="stylesheet">
+<style>
+ body{margin:0;padding:0;background-color:#2b1f4f;}
+ a{color:#b0246b;}
+ .content p,.content li{font-family:Jost,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65;color:#1b1726;}
+ .content h2,.content h3{font-family:Fraunces,Georgia,'Times New Roman',serif;color:#1b1726;}
+ .content img{max-width:100%;height:auto;}
+ @media (max-width:620px){ .paper{padding:22px 18px 26px !important;} .content h1{font-size:27px !important;} }
+</style></head>
+<body style="margin:0;padding:0;background-color:#2b1f4f;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#2b1f4f;"><tr><td align="center" style="padding:24px 10px;">
+ <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#fffaf0;border-radius:8px;">
+  <tr><td style="padding:0;"><img src="https://chaoticsunshine.com/email/masthead.png" width="600" alt="Chaotic Sunshine · Sunshine Mail" style="display:block;width:100%;max-width:600px;height:auto;border:0;border-radius:8px 8px 0 0;"></td></tr>
+  <tr><td class="paper content" style="padding:8px 40px 34px;">
+{{ message_content }}
+  </td></tr>
+  <tr><td style="padding:0;"><img src="https://chaoticsunshine.com/email/footer-art.png" width="600" alt="" style="display:block;width:100%;max-width:600px;height:auto;border:0;border-radius:0 0 8px 8px;"></td></tr>
+ </table>
+ <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;"><tr><td style="padding:20px 20px 8px;text-align:center;font-family:Jost,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:13px;line-height:1.6;color:#e9e2f5;">
+  You’re getting Sunshine Mail because you signed up at <a href="https://chaoticsunshine.com" style="color:#f6d681;">chaoticsunshine.com</a>.<br>
+  <a href="{{ unsubscribe_url }}" style="color:#f6d681;">Unsubscribe</a> anytime. No hard feelings.<br>
+  {{ address }}
+ </td></tr></table>
+</td></tr></table>
+</body></html>
