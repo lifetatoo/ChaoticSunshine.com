@@ -30,6 +30,7 @@ const content = [
   H3(d.discovery.title), ...d.discovery.paragraphs.map(P),
   box(`<p style="margin:0 0 10px;font-family:${serif};font-size:19px;font-style:italic;color:${C.teal};">${d.discovery.questionsTitle}</p>` + list(d.discovery.questions, 'ol'), `solid ${C.teal}`, '#eef7f6'),
   banner('band-3-make.png', '3. Make something'),
+  `<p style="margin:0 0 16px;"><img src="${IMG}${d.make.artEmail}" width="600" alt="${d.make.artAlt}" style="display:block;width:100%;max-width:600px;height:auto;border:0;border-radius:6px;"></p>`,
   box(H3(d.make.title) + small(d.make.time, C.plum) + list(d.make.steps, 'ol'), `dashed #8e9bc6`, '#ffffff'),
   banner('band-4-quest.png', '4. Side quest'),
   box(H3(d.quest.title) + small(d.quest.intro, C.plum) + list(d.quest.options, 'ul'), `solid #7fae9f`, '#f2f8f5'),
@@ -60,7 +61,7 @@ const template = (body) => `<!doctype html>
   <tr><td class="paper content" style="padding:8px 40px 34px;">
 ${body}
   </td></tr>
-  <tr><td style="padding:0;height:10px;line-height:10px;font-size:0;background-color:${C.pink};background-image:linear-gradient(90deg,${C.pink},${C.teal},${C.sapphire},${C.plum});border-radius:0 0 8px 8px;">&nbsp;</td></tr>
+  <tr><td style="padding:0;"><img src="${IMG}footer-art.png" width="600" alt="" style="display:block;width:100%;max-width:600px;height:auto;border:0;border-radius:0 0 8px 8px;"></td></tr>
  </table>
  <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;"><tr><td style="padding:20px 20px 8px;text-align:center;font-family:${sans};font-size:13px;line-height:1.6;color:#e9e2f5;">
   You’re getting Sunshine Mail because you signed up at <a href="https://chaoticsunshine.com" style="color:#f6d681;">chaoticsunshine.com</a>.<br>

@@ -49,3 +49,15 @@
  .cs.ssl-page .ssl-kicker{font-size:10px;letter-spacing:.06em}
  .cs.ssl-page .ssl-issue{font-size:11px}
 }
+/* Painted header and footer art, washi tape, journal page */
+.cs.ssl-page .ssl-mast{position:relative;margin:-34px calc(-1*clamp(20px,6vw,64px)) 22px;padding:0 clamp(20px,6vw,64px)}
+.cs.ssl-page .ssl-mast-art{display:block;width:calc(100% + 2*clamp(20px,6vw,64px));max-width:none;margin:0 calc(-1*clamp(20px,6vw,64px)) -28%;height:auto;position:relative;z-index:0}
+.cs.ssl-page .ssl-mast>*:not(.ssl-mast-art){position:relative;z-index:1}
+.cs.ssl-page .ssl-foot-art{display:block;width:calc(100% + 2*clamp(20px,6vw,64px));max-width:none;margin:10px calc(-1*clamp(20px,6vw,64px)) -40px;height:auto}
+.cs.ssl-page .ssl-band::after{content:'';position:absolute;top:-10px;right:22px;width:84px;height:22px;z-index:2;transform:rotate(5deg);opacity:.92;box-shadow:0 1px 2px #0002;background:repeating-linear-gradient(90deg,#e0a526 0 9px,#f6d681 9px 15px)}
+.cs.ssl-page .ssl-teal::after{right:auto;left:46%;transform:rotate(-4deg);background:radial-gradient(#fff9 2px,transparent 2.5px) 0 0/10px 10px,#ef7fb4}
+.cs.ssl-page .ssl-sapphire::after{background:repeating-linear-gradient(45deg,#bfe6dc 0 6px,#e9f7f2 6px 12px)}
+.cs.ssl-page .ssl-emerald::after{right:auto;left:46%;transform:rotate(-4deg);background:radial-gradient(#f6d681 2px,transparent 2.5px) 0 0/12px 12px,#7b4aa0}
+.cs.ssl-page .ssl-journal{position:relative;margin:0 0 22px;transform:rotate(-.8deg)}
+.cs.ssl-page .ssl-journal img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 22px #1b172630}
+.cs.ssl-page .ssl-journal::before{content:'';position:absolute;top:-10px;left:18px;width:90px;height:22px;z-index:1;transform:rotate(-6deg);background:radial-gradient(#fff9 2px,transparent 2.5px) 0 0/10px 10px,#ef7fb4;opacity:.92}

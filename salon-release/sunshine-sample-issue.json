@@ -1,66 +1,70 @@
 {
   "issue": "A sample letter",
-  "title": "Your prayer can lose the cover letter.",
-  "subject": "Your prayer can lose the cover letter",
-  "preview": "A three-word discovery in Romans 8, a five-minute art experiment, and a side quest for this week.",
-  "passage": "Romans 8:12–17",
-  "art": "assets/29-editorial-refresh/prayer-cover-letter-illustration.webp",
-  "artEmail": "prayer-cover-letter-illustration.jpg",
-  "artAlt": "A jewel-tone illustrated typewriter, a curled cover letter, an open journal, a cobalt mug and a plum pen. A taped note says formalities optional.",
-  "caption": "Formalities optional.",
+  "title": "Eighteen years bent over. Then Jesus saw her.",
+  "subject": "Eighteen years bent over. Then Jesus saw her.",
+  "preview": "A hidden word in Luke 13, a five-minute untie-the-knot experiment, and a side quest for this week.",
+  "passage": "Luke 13:10–17",
+  "art": "assets/sunshine-sample-bent-woman.webp",
+  "artEmail": "sunshine-sample-bent-woman.jpg",
+  "artAlt": "Colored pencil illustration in jewel tones of a woman standing upright with her arms open and her face lifted, a gold sunburst behind her and an untied rope at her feet.",
+  "caption": "Called forward. Set free.",
   "letter": {
     "kicker": "Thoughtful devotions for the beautifully messy days we actually have",
     "hello": "Hey Sunshine Friend!",
     "paragraphs": [
-      "Confession: I have caught myself drafting a prayer like a work email. Polite opening. A sentence about how busy everyone must be. A careful reason for taking up God’s time. Then, finally, the thing I actually needed to say.",
-      "<mark>“I hope this finds You well”</mark> is a lovely greeting. God probably does not need the update.",
-      "This month we’re sitting with Romans 8:12–17. Paul says the Spirit brings us into God’s family and teaches us to call Him Father. Family members don’t submit an application to come in the kitchen. They just walk in and say what’s going on.",
-      "If “Father” is a tender word for you, take your time. You can tell God that, too. That counts as praying."
+      "Here’s a story only Luke tells. A woman walks into the synagogue on the Sabbath, bent over. She has been that way for eighteen years. She can’t straighten up at all. Eighteen years of seeing mostly floor.",
+      "She doesn’t ask for anything. Luke never even tells us her name. <mark>Jesus sees her first.</mark> He calls her over and says, “Woman, you are set free.” He puts His hands on her, and she stands up straight and starts praising God, right there in the middle of the service.",
+      "Maybe you aren’t bent over. But most of us are carrying something we’ve held so long we’ve stopped noticing the weight. A worry. An old hurt. A to-do list that has quietly become a personality. Our shoulders know before we do.",
+      "This month, let’s let Him see it."
     ]
   },
   "discovery": {
     "kicker": "Beautifully unexpected Bible discoveries",
-    "title": "The word Jesus prayed on His hardest night",
+    "title": "The donkey, the rope and the daughter",
     "paragraphs": [
-      "Paul wrote Romans in Greek. But in verse 15 he keeps one small word in Aramaic, the language of home: <mark>Abba</mark>. It’s the word a child uses for a dad.",
-      "That word shows up only three times in the whole New Testament. The first is Mark 14:36, in the garden of Gethsemane, the night before the cross. Jesus, overwhelmed, falls to the ground and prays, “Abba, Father.” No cover letter. Just the truth.",
-      "Then Paul uses it twice more (Romans 8:15 and Galatians 4:6) to say the Spirit puts that same word in our mouths. The prayer Jesus prayed on His worst night is the prayer we’re invited to pray on ours.",
-      "And verse 17 goes one step further: we are heirs. In Paul’s world an adopted child took the family name and a full share of the inheritance. You are family in God’s house, with a seat at the table."
+      "The synagogue leader is not happy. There are six days for healing, he tells the crowd. Come back tomorrow.",
+      "Jesus answers with farm chores. Every one of you unties your ox or donkey on the Sabbath and leads it to water. Here’s the part that’s easy to miss: the Greek word for untying the animal (<em>lyō</em>) is the same word Jesus uses for setting her loose. <mark>If a donkey gets untied for a drink of water, she gets untied too.</mark>",
+      "Then He calls her a “daughter of Abraham,” a phrase found nowhere else in the New Testament. A few chapters later He calls Zacchaeus a “son of Abraham” (Luke 19:9). Two people the crowd had written off, and Jesus names them both as family.",
+      "Notice the order, too. Jesus saw her. Then He called her. Then He spoke freedom over her. Then He touched her. She was seen and named before anything else changed.",
+      "One more detail for your margin: this is the last scene in Luke set inside a synagogue. Jesus’ final word there is a woman standing up straight."
     ],
     "questionsTitle": "Good questions to sit with",
     "questions": [
-      "What do you usually say before you get to the real thing in prayer?",
-      "Jesus prayed “Abba” on His hardest night. What does that tell you about the kind of prayer that’s welcome on yours?",
-      "Where are you still acting like hired help in God’s house instead of family?"
+      "What have you carried so long that you’ve stopped noticing the weight?",
+      "The leader saw a broken rule. Jesus saw a daughter. When you look at the people around you, which do you tend to see first?",
+      "If you could stand up straight in one area of your life this month, what would you do first?"
     ]
   },
   "make": {
     "kicker": "Creative experiments for ordinary days",
-    "title": "Cross out the cover letter",
-    "time": "About 5 minutes · a card and a pen",
+    "title": "Untie the knot",
+    "time": "About 5 minutes · string or ribbon and a pen",
     "steps": [
-      "On an index card, write the polite opening you tend to use with God. Make it as formal as you like.",
-      "Draw one bold line through all of it. Enjoy that part.",
-      "Underneath, write two words in big letters: Abba, Father.",
-      "Add one honest sentence: “Here is what I’m carrying.” Leave it unfinished if you need to.",
-      "Doodle a tiny envelope with no stamp. Family mail doesn’t need postage. Tuck the card in your Bible at Romans 8."
-    ]
+      "Cut a piece of string or ribbon about as long as your hand.",
+      "Tie one knot for each thing you’ve carried so long you stopped noticing it. Name each one, out loud or on a sticky note.",
+      "Read Luke 13:12 slowly. Picture Jesus seeing you first.",
+      "Untie one knot. Just one. Pray one sentence about it.",
+      "Tape the string into your Bible next to Luke 13, knots and all. Untie the next one when you’re ready."
+    ],
+    "art": "assets/sunshine-sample-journal.webp",
+    "artEmail": "sunshine-sample-journal.jpg",
+    "artAlt": "An open journal with a pink and teal ribbon taped in with washi tape, one of its knots untied, beside colored pencils and a small doodled note."
   },
   "quest": {
     "kicker": "Real-life faith, side quests & encouragement",
-    "title": "The no-preamble week",
+    "title": "The look-up week",
     "intro": "Pick one. Do it this week. Bring back a story.",
     "options": [
-      "<strong>The red-light prayer.</strong> At the next red light, pray one sentence with no warm-up. Start with “Abba.”",
-      "<strong>The honest text.</strong> Send a friend a message with no small talk first: “Thinking of you. How are you really?”",
-      "<strong>The kitchen-table welcome.</strong> Invite someone over this week and tell them not to bring anything."
+      "<strong>The look-up walk.</strong> Take a ten-minute walk and keep your eyes up: trees, rooflines, sky. Notice three things you’d miss staring at the sidewalk.",
+      "<strong>See them first.</strong> At church, work or the grocery store, notice someone easy to overlook. Use their name and tell them one thing you appreciate.",
+      "<strong>Don’t wait for Monday.</strong> Do one kindness someone would say could wait. Do it today."
     ]
   },
   "verse": {
-    "text": "For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father.",
-    "ref": "Romans 8:15 · KJV"
+    "text": "When Jesus saw her, he called her forward and said to her, “Woman, you are set free from your infirmity.” Then he put his hands on her, and immediately she straightened up and praised God.",
+    "ref": "Luke 13:12–13 · NIV"
   },
   "signoff": "Till next time,",
   "name": "Amy",
-  "ps": "P.S. Hit reply and tell me the one sentence you prayed. I read every letter that comes back."
+  "ps": "P.S. Hit reply and tell me which knot you untied. I read every letter that comes back."
 }
