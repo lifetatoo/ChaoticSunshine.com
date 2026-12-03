@@ -64,3 +64,5 @@
 .cs.ssl-page .ssl-journal{max-width:520px;margin:6px auto 10px;transform:none}
 .cs.ssl-page .ssl-journal img{box-shadow:none;border-radius:0}
 .cs.ssl-page .ssl-journal::before{display:none}
+.cs.ssl-page .ssl-quests{max-width:560px;margin:4px auto 10px}
+.cs.ssl-page .ssl-quests img{display:block;width:100%;height:auto}

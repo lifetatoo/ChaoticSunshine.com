@@ -4,10 +4,10 @@
   "subject": "Eighteen years bent over. Then Jesus saw her.",
   "preview": "A hidden word in Luke 13, a five-minute untie-the-knot experiment, and a side quest for this week.",
   "passage": "Luke 13:10–17",
-  "art": "assets/sunshine-sample-bent-woman.webp",
-  "artEmail": "sunshine-sample-bent-woman.jpg",
-  "artAlt": "Colored pencil illustration in jewel tones of a woman standing upright with her arms open and her face lifted, a gold sunburst behind her and an untied rope at her feet.",
-  "caption": "Called forward. Set free.",
+  "art": "assets/sunshine-sample-sketchnote.webp",
+  "artEmail": "sunshine-sample-sketchnote.jpg",
+  "artAlt": "Sketchnote, From bent over to standing tall. 1. Bent over: a drooping flower, 18 years of looking down. 2. Seen: an eye, Jesus sees her first. 3. Called: a speech bubble, Woman, you are set free. 4. Untied: a loosened rope, the same word as untying a donkey. 5. Standing tall: an upright flower in the sun, named daughter of Abraham.",
+  "caption": "Seen. Called. Untied. Standing tall.",
   "letter": {
     "kicker": "Thoughtful devotions for the beautifully messy days we actually have",
     "hello": "Hey Sunshine Friend!",
@@ -20,12 +20,12 @@
   },
   "discovery": {
     "kicker": "Beautifully unexpected Bible discoveries",
-    "title": "The donkey, the rope and the daughter",
+    "title": "Daughter of Abraham",
     "paragraphs": [
-      "The synagogue leader is not happy. There are six days for healing, he tells the crowd. Come back tomorrow.",
-      "Jesus answers with farm chores. Every one of you unties your ox or donkey on the Sabbath and leads it to water. Here’s the part that’s easy to miss: the Greek word for untying the animal (<em>lyō</em>) is the same word Jesus uses for setting her loose. <mark>If a donkey gets untied for a drink of water, she gets untied too.</mark>",
-      "Then He calls her a “daughter of Abraham,” a phrase found nowhere else in the New Testament. A few chapters later He calls Zacchaeus a “son of Abraham” (Luke 19:9). Two people the crowd had written off, and Jesus names them both as family.",
-      "Notice the order, too. Jesus saw her. Then He called her. Then He spoke freedom over her. Then He touched her. She was seen and named before anything else changed.",
+      "<strong>Who was she?</strong> Luke gives us a few clues and no name. She was in a synagogue on the Sabbath, somewhere along Jesus’ long road to Jerusalem. Luke, a doctor, notes she had been bent over for eighteen years and “could not straighten up at all.” Anyone who had lived in that town a while had probably only ever seen her looking at the ground.",
+      "So the story never gives her a name. Then Jesus gives her one. He calls her a <mark>“daughter of Abraham,”</mark> a phrase found nowhere else in the New Testament. In front of the whole room, she is named family.",
+      "The synagogue leader is not happy. There are six days for healing, he tells the crowd. Come back tomorrow. Jesus answers with farm chores. Every one of you unties your ox or donkey on the Sabbath and leads it to water. Here’s the part that’s easy to miss: the Greek word for untying the animal (<em>lyō</em>) is the same word Jesus uses for setting her loose. <mark>If a donkey gets untied for a drink of water, she gets untied too.</mark>",
+      "A few chapters later Jesus calls Zacchaeus a “son of Abraham” (Luke 19:9). Two people the crowd had written off, and Jesus names them both as family.",
       "One more detail for your margin: this is the last scene in Luke set inside a synagogue. Jesus’ final word there is a woman standing up straight."
     ],
     "questionsTitle": "Good questions to sit with",
@@ -46,8 +46,8 @@
       "Untie one knot. Just one. Pray one sentence about it.",
       "Tape the string into your Bible next to Luke 13, knots and all. Untie the next one when you’re ready."
     ],
-    "art": "assets/sunshine-sample-journal.webp",
-    "artEmail": "sunshine-sample-journal.jpg",
+    "art": "assets/sunshine-sample-journal-page.webp",
+    "artEmail": "sunshine-sample-journal-page.jpg",
     "artAlt": "Journal page titled Untie the knot, 5 minutes, a string and a pen. 1. Cut a piece of string about as long as your hand. 2. Tie one knot for each thing you have carried too long. 3. Read Luke 13:12. Jesus sees you first. 4. Untie one knot. Pray one honest sentence. 5. Tape it in your Bible, knots and all."
   },
   "quest": {
@@ -55,10 +55,25 @@
     "title": "The look-up week",
     "intro": "Pick one. Do it this week. Bring back a story.",
     "options": [
-      "<strong>The look-up walk.</strong> Take a ten-minute walk and keep your eyes up: trees, rooflines, sky. Notice three things you’d miss staring at the sidewalk.",
-      "<strong>See them first.</strong> At church, work or the grocery store, notice someone easy to overlook. Use their name and tell them one thing you appreciate.",
-      "<strong>Don’t wait for Monday.</strong> Do one kindness someone would say could wait. Do it today."
-    ]
+      {
+        "icon": "sun",
+        "title": "The look-up walk",
+        "text": "Walk ten minutes with your eyes up. Spot three things you’d miss staring at the sidewalk."
+      },
+      {
+        "icon": "tag",
+        "title": "See them first",
+        "text": "Notice someone easy to overlook. Use their name and tell them one thing you appreciate."
+      },
+      {
+        "icon": "cal",
+        "title": "Don’t wait for Monday",
+        "text": "Do one kindness someone would say could wait. Do it today."
+      }
+    ],
+    "art": "assets/sunshine-sample-quest-cards.webp",
+    "artEmail": "sunshine-sample-quest-cards.jpg",
+    "artAlt": "Three side quest cards. The look-up walk: Walk ten minutes with your eyes up. Spot three things you’d miss staring at the sidewalk. See them first: Notice someone easy to overlook. Use their name and tell them one thing you appreciate. Don’t wait for Monday: Do one kindness someone would say could wait. Do it today."
   },
   "verse": {
     "text": "When Jesus saw her, he called her forward and said to her, “Woman, you are set free from your infirmity.” Then he put his hands on her, and immediately she straightened up and praised God.",

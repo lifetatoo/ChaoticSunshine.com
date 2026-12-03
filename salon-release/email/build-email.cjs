@@ -32,7 +32,8 @@ const content = [
   banner('band-3-make.png', '3. Make something'),
   `<p style="margin:0 0 16px;text-align:center;"><img src="${IMG}${d.make.artEmail}" width="480" alt="${d.make.artAlt}" style="display:inline-block;width:480px;max-width:100%;height:auto;border:0;"></p>`,
   banner('band-4-quest.png', '4. Side quest'),
-  box(H3(d.quest.title) + small(d.quest.intro, C.plum) + list(d.quest.options, 'ul'), `solid #7fae9f`, '#f2f8f5'),
+  H3(d.quest.title),
+  `<p style="margin:0 0 16px;text-align:center;"><img src="${IMG}${d.quest.artEmail}" width="520" alt="${d.quest.artAlt}" style="display:inline-block;width:520px;max-width:100%;height:auto;border:0;"></p>`,
   `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:32px 0 18px;"><tr><td style="padding:22px 24px 16px;background-color:#ffffff;border:3px solid ${C.pink};border-radius:12px;text-align:center;">` +
     `<p style="margin:0 0 10px;font-family:${sans};font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;color:${C.pink};">A verse to carry</p>` +
     `<p style="margin:0 0 12px;font-family:${serif};font-size:21px;line-height:1.4;font-style:italic;color:${C.ink};">“${d.verse.text}”</p>` +

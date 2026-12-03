@@ -20,7 +20,7 @@ module.exports = function sunshineSample(out) {
     `<p class="ssl-issue">${d.issue} · A monthly letter from Amy Grace · ${d.passage}</p>` +
     `<h1 id="ssl-title">${d.title.replace(/(\.\s)([^.]+\.)$/, '$1<em>$2</em>')}</h1>` +
     `</header>` +
-    `<figure class="ssl-art"><img src="${d.art}" alt="${d.artAlt}" width="1323" height="1024" loading="lazy" decoding="async"><figcaption>${d.caption}</figcaption></figure>` +
+    `<figure class="ssl-art"><img src="${d.art}" alt="${d.artAlt}" width="1200" height="960" loading="lazy" decoding="async"><figcaption>${d.caption}</figcaption></figure>` +
 
     `<section class="ssl-section" aria-labelledby="ssl-letter-h">` +
     `<header class="ssl-band ssl-pink"><span class="ssl-band-paint" aria-hidden="true"></span><span class="ssl-band-num" aria-hidden="true">1</span><h2 id="ssl-letter-h">The letter</h2><p class="ssl-kicker">${d.letter.kicker}</p></header>` +
@@ -37,7 +37,7 @@ module.exports = function sunshineSample(out) {
 
     `<section class="ssl-section" aria-labelledby="ssl-quest-h">` +
     band('emerald', '4', 'Side quest', d.quest.kicker).replace('<h2>', '<h2 id="ssl-quest-h">') +
-    `<div class="ssl-ticket"><h3 class="ssl-title">${d.quest.title}</h3><p class="ssl-time">${d.quest.intro}</p><ul>${d.quest.options.map(o => `<li>${o}</li>`).join('')}</ul></div></section>` +
+    `<h3 class="ssl-title">${d.quest.title}</h3><figure class="ssl-quests"><img src="${d.quest.art}" alt="${d.quest.artAlt}" width="1200" height="1314" loading="lazy" decoding="async"></figure></section>` +
 
     `<aside class="ssl-verse" aria-label="A verse to carry"><p class="ssl-verse-label">A verse to carry</p><blockquote><p>“${d.verse.text}”</p></blockquote><p class="ssl-verse-ref">${d.verse.ref}</p></aside>` +
     `<div class="ssl-sign"><p class="ssl-signoff">${d.signoff}</p><p class="ssl-name">${d.name} <span aria-hidden="true">♡</span></p><p class="ssl-ps">${d.ps}</p></div><img class="ssl-foot-art" src="assets/sunshine-mail-footer-art.webp" alt="" width="2048" height="1024" loading="lazy">` +
