@@ -33,7 +33,7 @@ module.exports = function sunshineSample(out) {
 
     `<section class="ssl-section" aria-labelledby="ssl-make-h">` +
     band('sapphire', '3', 'Make something', d.make.kicker).replace('<h2>', '<h2 id="ssl-make-h">') +
-    `<figure class="ssl-journal"><img src="${d.make.art}" alt="${d.make.artAlt}" width="1200" height="1280" loading="lazy" decoding="async"></figure></section>` +
+    `<figure class="ssl-journal"><img src="${d.make.art}" alt="${d.make.artAlt}" width="1200" height="1280" loading="lazy" decoding="async"></figure><p class="ssl-after">${d.make.sampleCaption}</p><figure class="ssl-journal ssl-filled"><img src="${d.make.sampleArt}" alt="${d.make.sampleAlt}" width="1200" height="1400" loading="lazy" decoding="async"></figure></section>` +
 
     `<section class="ssl-section" aria-labelledby="ssl-quest-h">` +
     band('emerald', '4', 'Side quest', d.quest.kicker).replace('<h2>', '<h2 id="ssl-quest-h">') +

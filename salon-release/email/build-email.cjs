@@ -31,6 +31,8 @@ const content = [
   box(`<p style="margin:0 0 10px;font-family:${serif};font-size:19px;font-style:italic;color:${C.teal};">${d.discovery.questionsTitle}</p>` + list(d.discovery.questions, 'ol'), `solid ${C.teal}`, '#eef7f6'),
   banner('band-3-make.png', '3. Make something'),
   `<p style="margin:0 0 16px;text-align:center;"><img src="${IMG}${d.make.artEmail}" width="480" alt="${d.make.artAlt}" style="display:inline-block;width:480px;max-width:100%;height:auto;border:0;"></p>`,
+  `<p style="margin:8px 0 6px;font-family:${serif};font-size:20px;font-style:italic;color:${C.magenta};text-align:center;">${d.make.sampleCaption}</p>`,
+  `<p style="margin:0 0 16px;text-align:center;"><img src="${IMG}${d.make.sampleArtEmail}" width="480" alt="${d.make.sampleAlt}" style="display:inline-block;width:480px;max-width:100%;height:auto;border:0;"></p>`,
   banner('band-4-quest.png', '4. Side quest'),
   H3(d.quest.title),
   `<p style="margin:0 0 16px;text-align:center;"><img src="${IMG}${d.quest.artEmail}" width="520" alt="${d.quest.artAlt}" style="display:inline-block;width:520px;max-width:100%;height:auto;border:0;"></p>`,

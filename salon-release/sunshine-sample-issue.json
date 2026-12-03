@@ -48,7 +48,11 @@
     ],
     "art": "assets/sunshine-sample-journal-page.webp",
     "artEmail": "sunshine-sample-journal-page.jpg",
-    "artAlt": "Journal page titled Untie the knot, 5 minutes, a string and a pen. 1. Cut a piece of string about as long as your hand. 2. Tie one knot for each thing you have carried too long. 3. Read Luke 13:12. Jesus sees you first. 4. Untie one knot. Pray one honest sentence. 5. Tape it in your Bible, knots and all."
+    "artAlt": "Journal page titled Untie the knot, 5 minutes, a string and a pen. 1. Cut a piece of string about as long as your hand. 2. Tie one knot for each thing you have carried too long. 3. Read Luke 13:12. Jesus sees you first. 4. Untie one knot. Pray one honest sentence. 5. Tape it in your Bible, knots and all.",
+    "sampleCaption": "Here’s what mine looked like after.",
+    "sampleArt": "assets/sunshine-sample-journal-filled.webp",
+    "sampleArtEmail": "sunshine-sample-journal-filled.jpg",
+    "sampleAlt": "A finished journal page dated Sunday, Dec 7, Luke 13:12, titled My knots. A pink string is taped across with three knots labeled the never-ending to-do list, an old hurt I keep replaying, and comparing myself, marked untied today. Notes: Jesus saw her first. He sees me first, too. My one honest sentence: Lord, I keep measuring my life against hers. I’m setting it down. Help me stand up straight. 1 untied. 2 to go. No rush."
   },
   "quest": {
     "kicker": "Real-life faith, side quests & encouragement",
