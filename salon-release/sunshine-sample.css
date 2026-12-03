@@ -1,0 +1,69 @@
+/* Sunshine Mail sample letter: watercolor jewel-tone letter, matching the illustrated welcome letter. */
+.ssl-page{--ssl-ink:#1b1726;--ssl-pink:#d6337f;--ssl-magenta:#b0246b;--ssl-teal:#0e8c8c;--ssl-sapphire:#1d3c8c;--ssl-emerald:#0b5d4a;--ssl-gold:#e0a526;--ssl-plum:#5e2a84;--ssl-cream:#fffaf0}.cs.ssl-page .ssl-stage{padding:28px 0 56px}.cs.ssl-page .ssl-intro{max-width:640px;margin:0 auto 22px;text-align:center;font:400 17px/1.6 Jost,Arial,sans-serif;color:inherit}
+
+/* Paper with a painted watercolor edge */
+.cs.ssl-page .ssl-letter{position:relative;max-width:780px;margin:0 auto;padding:18px;border-radius:6px;
+ background:
+  radial-gradient(60% 40% at 0% 0%,#d6337fee,transparent 70%),
+  radial-gradient(55% 45% at 100% 0%,#0e8c8cee,transparent 70%),
+  radial-gradient(50% 40% at 100% 100%,#1d3c8cee,transparent 70%),
+  radial-gradient(55% 40% at 0% 100%,#5e2a84ee,transparent 70%),
+  radial-gradient(40% 30% at 50% 50%,#e0a52666,transparent 80%),
+  linear-gradient(135deg,#d6337f,#0e8c8c 35%,#1d3c8c 70%,#5e2a84);
+ box-shadow:0 22px 48px #12081f40}.cs.ssl-page .ssl-paper{position:relative;background:
+  radial-gradient(120% 60% at 50% 0%,#fff,transparent 60%),
+  var(--paper-grain,none),var(--ssl-cream);
+ color:var(--ssl-ink);padding:34px clamp(20px,6vw,64px) 40px;
+ clip-path:polygon(0 .6%,6% 0,22% .5%,41% 0,63% .6%,82% 0,100% .5%,99.5% 18%,100% 39%,99.4% 61%,100% 83%,99.5% 100%,78% 99.5%,57% 100%,36% 99.4%,15% 100%,0 99.4%,.5% 77%,0 55%,.6% 31%,0 12%);
+ font:400 18px/1.68 Jost,Arial,sans-serif}.cs.ssl-page .ssl-paper p{margin:0 0 1em}.cs.ssl-page .ssl-paper mark{background:linear-gradient(100deg,transparent 2%,#e0a52699 4%,#f6c94f99 70%,transparent 98%);color:inherit;padding:0 .2em;border-radius:.3em}
+
+/* Masthead */
+.cs.ssl-page .ssl-mast{text-align:center;margin-bottom:22px}.cs.ssl-page .ssl-brand{margin:0 0 4px}.cs.ssl-page .ssl-brand img{width:170px;height:auto;display:inline-block}.cs.ssl-page .ssl-mast-title{margin:0;display:inline-flex;align-items:flex-start;gap:6px;font:700 clamp(40px,8vw,64px)/1 Fraunces,Georgia,serif;letter-spacing:-.01em;
+ background:linear-gradient(95deg,var(--ssl-pink),var(--ssl-magenta) 40%,var(--ssl-plum) 75%,var(--ssl-sapphire));-webkit-background-clip:text;background-clip:text;color:transparent;padding:4px 0}.cs.ssl-page .ssl-sun{font-size:.55em;color:var(--ssl-gold);-webkit-text-fill-color:var(--ssl-gold)}.cs.ssl-page .ssl-issue{margin:10px 0 16px !important;font:700 12px/1.5 Jost,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ssl-teal)}.cs.ssl-page .ssl-mast h1{margin:0;font:700 clamp(28px,5vw,40px)/1.12 Fraunces,Georgia,serif;color:var(--ssl-ink)}.cs.ssl-page .ssl-mast h1 em{font-style:normal;background:linear-gradient(transparent 58%,#d6337f40 58%,#d6337f40 92%,transparent 92%)}.cs.ssl-page .ssl-art{margin:0 0 30px;text-align:center}.cs.ssl-page .ssl-art img{width:100%;height:auto;border-radius:4px;box-shadow:0 10px 24px #1b172626;transform:rotate(-.6deg)}.cs.ssl-page .ssl-art figcaption{margin-top:8px;font:400 26px/1 Hand,'Comic Sans MS',cursive;color:var(--ssl-plum)}
+
+/* Painted section bands */
+.cs.ssl-page .ssl-section{margin:34px 0 8px}.cs.ssl-page .ssl-band{position:relative;isolation:isolate;margin:0 0 18px;padding:14px 18px 12px 64px;color:#fff}.cs.ssl-page .ssl-band-paint{position:absolute;inset:0;z-index:-1;border-radius:4px;
+ clip-path:polygon(0 18%,3% 4%,30% 9%,55% 0,80% 7%,99% 2%,100% 40%,98% 88%,72% 100%,44% 93%,18% 100%,1% 92%);
+ transform:rotate(-.7deg)}.cs.ssl-page .ssl-pink .ssl-band-paint{background:radial-gradient(70% 140% at 15% 30%,#ef5ba1,transparent 70%),linear-gradient(100deg,var(--ssl-pink),var(--ssl-magenta) 60%,var(--ssl-plum))}.cs.ssl-page .ssl-teal .ssl-band-paint{background:radial-gradient(70% 140% at 20% 30%,#27b5ad,transparent 70%),linear-gradient(100deg,var(--ssl-teal),#0b6f7d 60%,var(--ssl-sapphire))}.cs.ssl-page .ssl-sapphire .ssl-band-paint{background:radial-gradient(70% 140% at 20% 30%,#3d63c9,transparent 70%),linear-gradient(100deg,var(--ssl-sapphire),#2a2f86 60%,var(--ssl-plum))}.cs.ssl-page .ssl-emerald .ssl-band-paint{background:radial-gradient(70% 140% at 20% 30%,#1c8a6a,transparent 70%),linear-gradient(100deg,var(--ssl-emerald),#0d6f5c 60%,var(--ssl-teal))}.cs.ssl-page .ssl-band-num{position:absolute;left:14px;top:50%;transform:translateY(-50%) rotate(-6deg);width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:var(--ssl-gold);color:var(--ssl-ink);font:700 20px/1 Fraunces,Georgia,serif;box-shadow:2px 3px 0 #1b172633}.cs.ssl-page .ssl-band h2{margin:0;font:400 clamp(24px,4vw,30px)/1.1 Marker,'Comic Sans MS',cursive;color:#fff;letter-spacing:.01em}.cs.ssl-page .ssl-kicker{margin:4px 0 0 !important;font:700 12px/1.4 Jost,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;opacity:.95}.cs.ssl-page .ssl-hello{font:400 34px/1.1 Hand,'Comic Sans MS',cursive;color:var(--ssl-magenta);margin-bottom:.4em !important}.cs.ssl-page .ssl-title{margin:0 0 .6em;font:700 24px/1.25 Fraunces,Georgia,serif;color:var(--ssl-ink)}.cs.ssl-page .ssl-questions{margin:20px 0 0;padding:18px 20px 8px;border-left:5px solid var(--ssl-teal);background:#0e8c8c12;border-radius:0 8px 8px 0}.cs.ssl-page .ssl-questions h4{margin:0 0 10px;font:400 26px/1 Hand,'Comic Sans MS',cursive;color:var(--ssl-teal)}.cs.ssl-page .ssl-questions ol{margin:0;padding-left:1.4em}.cs.ssl-page .ssl-questions li{margin:0 0 .7em;padding-left:.2em}.cs.ssl-page .ssl-questions li::marker{font:700 18px Fraunces,Georgia,serif;color:var(--ssl-teal)}.cs.ssl-page .ssl-card{position:relative;padding:22px 24px 10px;background:#fff;border:2px dashed #1d3c8c66;border-radius:6px;box-shadow:4px 6px 0 #1d3c8c1f;transform:rotate(.4deg)}.cs.ssl-page .ssl-card::before{content:'';position:absolute;top:-11px;left:50%;width:90px;height:22px;transform:translateX(-50%) rotate(-3deg);background:repeating-linear-gradient(90deg,#e0a526bb 0 8px,#f6d681bb 8px 12px)}.cs.ssl-page .ssl-card ol{margin:0 0 12px;padding-left:1.4em}.cs.ssl-page .ssl-card li{margin:0 0 .6em}.cs.ssl-page .ssl-card li::marker{color:var(--ssl-sapphire);font-weight:700}.cs.ssl-page .ssl-time{font:700 13px/1.4 Jost,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ssl-plum)}.cs.ssl-page .ssl-ticket{position:relative;padding:22px 24px 12px;background:linear-gradient(#0b5d4a0f,#0b5d4a0f),#fff;border:2px solid #0b5d4a55;border-radius:10px;}.cs.ssl-page .ssl-ticket ul{margin:0 0 10px;padding:0;list-style:none}.cs.ssl-page .ssl-ticket li{position:relative;margin:0 0 .8em;padding-left:30px}.cs.ssl-page .ssl-ticket li::before{content:'☐';position:absolute;left:0;top:-.05em;font-size:22px;color:var(--ssl-emerald)}
+
+/* Verse box and sign-off */
+.cs.ssl-page .ssl-verse{position:relative;margin:40px 0 26px;padding:26px 26px 18px;background:#fff;border-radius:10px;
+ box-shadow:0 0 0 3px var(--ssl-pink),8px 10px 0 #5e2a8426;transform:rotate(-.8deg);text-align:center}.cs.ssl-page .ssl-verse-label{position:absolute;top:-14px;left:50%;transform:translateX(-50%);margin:0 !important;padding:2px 14px;background:var(--ssl-pink);color:#fff;border-radius:20px;font:700 12px/1.6 Jost,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}.cs.ssl-page .ssl-verse blockquote{margin:0;padding:0;border:0}.cs.ssl-page .ssl-verse blockquote p{font:400 30px/1.2 Hand,'Comic Sans MS',cursive;color:var(--ssl-ink)}.cs.ssl-page .ssl-verse-ref{margin:0 !important;font:700 13px/1.4 Jost,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ssl-teal)}.cs.ssl-page .ssl-sign{margin-top:8px}.cs.ssl-page .ssl-signoff{margin:0 !important;font:400 30px/1 Hand,'Comic Sans MS',cursive;color:var(--ssl-teal)}.cs.ssl-page .ssl-name{margin:0 0 18px !important;font:400 48px/1.1 Marker,'Comic Sans MS',cursive;color:var(--ssl-magenta)}.cs.ssl-page .ssl-name span{color:var(--ssl-pink);font-size:.7em}.cs.ssl-page .ssl-ps{padding-top:14px;border-top:2px dotted #5e2a8455;font-size:16px;color:#3a3348}.cs.ssl-page .ssl-cta{margin:30px auto 0;text-align:center}.cs.ssl-page .ssl-cta .button{display:inline-block}.cs.ssl-page .ssl-cta small{display:block;margin-top:8px;opacity:.85}
+
+@media (max-width:560px){
+.cs.ssl-page .ssl-letter{padding:10px}.cs.ssl-page .ssl-paper{font-size:17px;padding:26px 18px 30px}.cs.ssl-page .ssl-band{padding-left:56px}.cs.ssl-page .ssl-band-num{width:32px;height:32px;font-size:17px;left:12px}.cs.ssl-page .ssl-verse blockquote p{font-size:25px}.cs.ssl-page .ssl-card,.cs.ssl-page .ssl-ticket{padding-left:16px;padding-right:16px}
+}
+@media (prefers-reduced-motion:reduce){.cs.ssl-page .ssl-art img,.cs.ssl-page .ssl-card,.cs.ssl-page .ssl-verse,.cs.ssl-page .ssl-band-paint{transform:none}}
+@media print{.cs.ssl-page .ssl-letter{background:none;box-shadow:none;padding:0}.cs.ssl-page .ssl-paper{clip-path:none}.cs.ssl-page .ssl-cta,.cs.ssl-page .ssl-intro{display:none}}
+
+.cs.ssl-page section.ssl-section{padding:0}
+.cs.ssl-page section.ssl-stage{padding:28px 0 56px}
+.cs.ssl-page .ssl-band{padding:14px 18px 12px 64px}
+.cs.ssl-page .ssl-sign p{color:inherit}
+.cs.ssl-page .ssl-sign .ssl-name{color:var(--ssl-magenta)}
+.cs.ssl-page .ssl-sign .ssl-signoff{color:var(--ssl-teal)}
+.cs.ssl-page .ssl-sign .ssl-ps{color:#3a3348}
+@media (max-width:560px){.cs.ssl-page .ssl-band{padding-left:56px}}
+@media (max-width:560px){
+ .cs.ssl-page .ssl-mast-title{font-size:38px;white-space:nowrap}
+ .cs.ssl-page .ssl-kicker{font-size:10px;letter-spacing:.06em}
+ .cs.ssl-page .ssl-issue{font-size:11px}
+}
+/* Painted header and footer art, washi tape, journal page */
+.cs.ssl-page .ssl-mast{position:relative;margin:-34px calc(-1*clamp(20px,6vw,64px)) 22px;padding:0 clamp(20px,6vw,64px)}
+.cs.ssl-page .ssl-mast-art{display:block;width:calc(100% + 2*clamp(20px,6vw,64px));max-width:none;margin:0 calc(-1*clamp(20px,6vw,64px)) -28%;height:auto;position:relative;z-index:0}
+.cs.ssl-page .ssl-mast>*:not(.ssl-mast-art){position:relative;z-index:1}
+.cs.ssl-page .ssl-foot-art{display:block;width:calc(100% + 2*clamp(20px,6vw,64px));max-width:none;margin:10px calc(-1*clamp(20px,6vw,64px)) -40px;height:auto}
+.cs.ssl-page .ssl-band::after{content:'';position:absolute;top:-10px;right:22px;width:84px;height:22px;z-index:2;transform:rotate(5deg);opacity:.92;box-shadow:0 1px 2px #0002;background:repeating-linear-gradient(90deg,#e0a526 0 9px,#f6d681 9px 15px)}
+.cs.ssl-page .ssl-teal::after{right:auto;left:46%;transform:rotate(-4deg);background:radial-gradient(#fff9 2px,transparent 2.5px) 0 0/10px 10px,#ef7fb4}
+.cs.ssl-page .ssl-sapphire::after{background:repeating-linear-gradient(45deg,#bfe6dc 0 6px,#e9f7f2 6px 12px)}
+.cs.ssl-page .ssl-emerald::after{right:auto;left:46%;transform:rotate(-4deg);background:radial-gradient(#f6d681 2px,transparent 2.5px) 0 0/12px 12px,#7b4aa0}
+.cs.ssl-page .ssl-journal{position:relative;margin:0 0 22px;transform:rotate(-.8deg)}
+.cs.ssl-page .ssl-journal img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 22px #1b172630}
+.cs.ssl-page .ssl-journal::before{content:'';position:absolute;top:-10px;left:18px;width:90px;height:22px;z-index:1;transform:rotate(-6deg);background:radial-gradient(#fff9 2px,transparent 2.5px) 0 0/10px 10px,#ef7fb4;opacity:.92}
+.cs.ssl-page .ssl-journal{max-width:520px;margin:6px auto 10px;transform:none}
+.cs.ssl-page .ssl-journal img{box-shadow:none;border-radius:0}
+.cs.ssl-page .ssl-journal::before{display:none}
+.cs.ssl-page .ssl-quests{max-width:560px;margin:4px auto 10px}
+.cs.ssl-page .ssl-quests img{display:block;width:100%;height:auto}
+.cs.ssl-page .ssl-after{margin:18px 0 6px !important;text-align:center;font:400 30px/1.1 Hand,'Comic Sans MS',cursive;color:var(--ssl-magenta)}
