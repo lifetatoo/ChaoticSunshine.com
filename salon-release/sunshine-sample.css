@@ -61,3 +61,6 @@
 .cs.ssl-page .ssl-journal{position:relative;margin:0 0 22px;transform:rotate(-.8deg)}
 .cs.ssl-page .ssl-journal img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 10px 22px #1b172630}
 .cs.ssl-page .ssl-journal::before{content:'';position:absolute;top:-10px;left:18px;width:90px;height:22px;z-index:1;transform:rotate(-6deg);background:radial-gradient(#fff9 2px,transparent 2.5px) 0 0/10px 10px,#ef7fb4;opacity:.92}
+.cs.ssl-page .ssl-journal{max-width:520px;margin:6px auto 10px;transform:none}
+.cs.ssl-page .ssl-journal img{box-shadow:none;border-radius:0}
+.cs.ssl-page .ssl-journal::before{display:none}

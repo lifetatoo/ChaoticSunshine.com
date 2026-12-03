@@ -30,8 +30,7 @@ const content = [
   H3(d.discovery.title), ...d.discovery.paragraphs.map(P),
   box(`<p style="margin:0 0 10px;font-family:${serif};font-size:19px;font-style:italic;color:${C.teal};">${d.discovery.questionsTitle}</p>` + list(d.discovery.questions, 'ol'), `solid ${C.teal}`, '#eef7f6'),
   banner('band-3-make.png', '3. Make something'),
-  `<p style="margin:0 0 16px;"><img src="${IMG}${d.make.artEmail}" width="600" alt="${d.make.artAlt}" style="display:block;width:100%;max-width:600px;height:auto;border:0;border-radius:6px;"></p>`,
-  box(H3(d.make.title) + small(d.make.time, C.plum) + list(d.make.steps, 'ol'), `dashed #8e9bc6`, '#ffffff'),
+  `<p style="margin:0 0 16px;text-align:center;"><img src="${IMG}${d.make.artEmail}" width="480" alt="${d.make.artAlt}" style="display:inline-block;width:480px;max-width:100%;height:auto;border:0;"></p>`,
   banner('band-4-quest.png', '4. Side quest'),
   box(H3(d.quest.title) + small(d.quest.intro, C.plum) + list(d.quest.options, 'ul'), `solid #7fae9f`, '#f2f8f5'),
   `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:32px 0 18px;"><tr><td style="padding:22px 24px 16px;background-color:#ffffff;border:3px solid ${C.pink};border-radius:12px;text-align:center;">` +
