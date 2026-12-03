@@ -37,7 +37,7 @@ body{margin:0;background:#fffaf0}
 .mast{background:url(${src}/header-art.png) center top/cover no-repeat #fffaf0}
 .foot{height:300px;background:url(${src}/footer-art.png) center bottom/cover no-repeat #fffaf0}
 .sign{height:150px}
-.sign .a{position:absolute;left:40px;top:14px;font:400 36px/1 Hand;color:#0e8c8c}
+.sign .a{position:absolute;left:40px;top:8px;font:400 46px/1 Hand;color:#0e8c8c}
 .sign .b{position:absolute;left:40px;top:56px;font:400 60px/1 Marker;color:#b0246b}
 .sign .h{position:absolute;left:190px;top:66px;font:44px/1 serif;color:#d6337f}
 `;

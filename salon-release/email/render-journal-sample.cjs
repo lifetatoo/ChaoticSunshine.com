@@ -15,13 +15,13 @@ body{margin:0}
 .date{position:absolute;left:62px;top:52px;font:400 26px/1 Hand;color:#5e2a84}
 .ref{position:absolute;right:62px;top:50px;font:400 22px/1 Marker;color:#0e8c8c}
 h2{position:absolute;left:62px;top:86px;margin:0;font:400 34px/1 Marker;color:#b0246b}
-.lbl{position:absolute;font:400 24px/1.05 Hand;color:#2b2140}
+.lbl{position:absolute;font:400 27px/1 Hand;color:#2b2140}
 .hl{background:linear-gradient(100deg,transparent 2%,#f6d681cc 4%,#f6d681cc 96%,transparent 98%);padding:0 4px}
 .pk{background:linear-gradient(100deg,transparent 2%,#ef7fb466 4%,#ef7fb466 96%,transparent 98%);padding:0 4px}
 .prayer{position:absolute;left:62px;right:62px;top:470px;font:400 30px/1.15 Hand;color:#2b2140}
 .box{position:absolute;left:52px;right:52px;top:452px;height:120px;border:2.5px dashed #0e8c8c;border-radius:10px}
 .boxlbl{position:absolute;left:66px;top:440px;background:#fffdf6;padding:0 8px;font:400 22px/1 Hand;color:#0e8c8c}
-.done{position:absolute;left:62px;top:600px;font:400 24px/1 Hand;color:#0b5d4a}
+.done{position:absolute;left:62px;top:600px;font:400 28px/1 Hand;color:#0b5d4a}
 svg{position:absolute;inset:0}
 </style><div id="pg"><div class="page"></div>
 <div class="tape" style="left:70px;top:168px;transform:rotate(-8deg);background:radial-gradient(#fff9 2.5px,transparent 3px) 0 0/12px 12px,#ef7fb4"></div>
@@ -39,7 +39,7 @@ svg{position:absolute;inset:0}
 </svg>
 <div class="lbl" style="left:60px;top:286px;width:170px;text-align:center">the never-ending<br>to-do list</div>
 <div class="lbl" style="left:262px;top:296px;width:140px;text-align:center">an old hurt I<br>keep replaying</div>
-<div class="lbl" style="left:404px;top:336px;width:160px;text-align:center"><span class="hl">untied today!</span><br>comparing myself</div>
+<div class="lbl" style="left:384px;top:336px;width:180px;text-align:center;font-size:24px"><span class="hl">untied today!</span><br>comparing myself</div>
 <div class="lbl" style="left:132px;top:386px;width:360px"><span class="pk">Jesus saw her first.</span><br>He sees me first, too.</div>
 <div class="box"></div><div class="boxlbl">my one honest sentence</div>
 <div class="prayer">Lord, I keep measuring my life against hers. I’m setting it down. Help me stand up straight.</div>

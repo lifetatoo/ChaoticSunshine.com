@@ -41,7 +41,7 @@ const content = [
     `<p style="margin:0 0 10px;font-family:${sans};font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;color:${C.pink};">A verse to carry</p>` +
     `<p style="margin:0 0 12px;font-family:${serif};font-size:21px;line-height:1.4;font-style:italic;color:${C.ink};">“${d.verse.text}”</p>` +
     `<p style="margin:0;font-family:${sans};font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;color:${C.teal};">${d.verse.ref}</p></td></tr></table>`,
-  `<p style="margin:10px 0 0;"><img src="${IMG}signoff.png" width="300" alt="Till next time, Amy" style="display:block;width:300px;max-width:60%;height:auto;border:0;"></p>`,
+  `<p style="margin:10px 0 0;"><img src="${IMG}signoff.png" width="360" alt="Till next time, Amy" style="display:block;width:360px;max-width:80%;height:auto;border:0;"></p>`,
   `<p style="margin:14px 0 0;padding-top:14px;border-top:2px dotted #c9b8d6;font-family:${sans};font-size:15px;line-height:1.6;color:#3a3348;">${d.ps}</p>`,
 ].join('\n');
 
