@@ -27,36 +27,32 @@
 .cs .adv-wall{padding:60px 0 40px;background:linear-gradient(#fdf3e4,#f8e9d6);position:relative}
 .cs .adv-wall:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 120px,#e9d6bc33 120px 122px);pointer-events:none}
 .cs .adv-wall-title{text-align:center;color:var(--sapphire);font-size:clamp(30px,4vw,42px)}
-.cs .adv-doors{list-style:none;padding:0;margin:26px auto 18px;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;max-width:980px;position:relative}
-.cs .adv-slot{margin:0;perspective:900px;aspect-ratio:3/4;position:relative}
-.cs .adv-slot.adv-star{grid-column:1/-1;aspect-ratio:auto;height:230px;width:min(100%,560px);justify-self:center}
-.cs .adv-door{all:unset;box-sizing:border-box;display:block;width:100%;height:100%;position:relative;cursor:pointer;border-radius:10px}
-.cs .adv-arch .adv-door,.cs .adv-arch .adv-door-front,.cs .adv-arch .adv-door-inside{border-radius:999px 999px 10px 10px}
-.cs .adv-round .adv-door-front:after{content:'';position:absolute;top:14%;left:50%;width:34%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,#FFF4C9 0 30%,#F4CD70 70%);box-shadow:inset 0 0 0 4px #ffffff55;opacity:.85}
-.cs .adv-door-inside{position:absolute;inset:0;border-radius:10px;background:radial-gradient(circle at 50% 40%,#FFF8E3,#F6E2BD);box-shadow:inset 0 0 0 3px #e6c98e,inset 0 6px 18px #b2894a55;display:flex;align-items:center;justify-content:center;padding:12px;text-align:center}
-.cs .adv-peek{font:26px/1.05 'Nanum Pen Script',cursive;color:var(--sapphire);transform:rotate(-3deg)}
-.cs .adv-door-front{position:absolute;inset:0;border-radius:10px;background:var(--dc) linear-gradient(160deg,#ffffff26,transparent 45%,#00000026);box-shadow:inset 0 0 0 4px #ffffff22,inset 0 0 0 7px var(--dcd),4px 6px 0 var(--dcd),0 10px 22px #2a1a0a33;display:flex;flex-direction:column;align-items:center;justify-content:center;transform-origin:left center;transition:transform .9s cubic-bezier(.3,1.4,.5,1),box-shadow .9s;backface-visibility:hidden;z-index:2}
+.cs .adv-doors{list-style:none;padding:0;margin:26px auto 30px;display:grid;grid-template-columns:repeat(5,1fr);gap:24px 20px;max-width:980px;position:relative}
+.cs .adv-slot{margin:0;perspective:900px;position:relative}
+.cs .adv-door{all:unset;box-sizing:border-box;display:flex;flex-direction:column;width:100%;position:relative;cursor:pointer;border-radius:10px;background:var(--dc);padding:0 6px 6px;box-shadow:4px 6px 0 var(--dcd),0 10px 22px #2a1a0a33}.cs .adv-band{display:flex;align-items:center;justify-content:center;height:52px;background:linear-gradient(180deg,#ffffff1f,transparent),var(--dc);border-radius:10px 10px 0 0}.cs .adv-door-box{position:relative;display:block;aspect-ratio:430/448;border-radius:6px}
+.cs .adv-door-inside{position:absolute;inset:0;border-radius:8px;overflow:hidden;background:radial-gradient(circle at 50% 30%,#FFFDF5,#F8E6C3);box-shadow:inset 0 0 0 3px var(--gold),inset 0 6px 18px #b2894a40;display:flex;align-items:center;justify-content:center;padding:12px;text-align:center}
+.cs .adv-door-inside{flex-direction:column;gap:6px;padding:12px;justify-content:center}.cs .adv-in-title{font:700 clamp(13px,1.35vw,17px)/1.15 'Playfair Display',Georgia,serif;color:var(--sapphire)}.cs .adv-in-verse{font:clamp(12px,1.1vw,14px)/1.3 Georgia,serif;font-style:italic;color:#3d2f45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.cs .adv-in-ref{font:800 9px/1.3 Jost,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--pink-d)}
+.cs .adv-door-front{position:absolute;inset:0;border-radius:8px;overflow:visible;transform-origin:left center;transition:transform .9s cubic-bezier(.3,1.4,.5,1);backface-visibility:hidden;z-index:2}
+.cs .adv-door-front img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px}
 .cs .adv-teal{--dc:var(--teal);--dcd:var(--teal-d)}.cs .adv-peacock{--dc:var(--peacock);--dcd:var(--peacock-d)}.cs .adv-sapphire{--dc:var(--sapphire);--dcd:var(--sapphire-d)}.cs .adv-pink{--dc:var(--pink);--dcd:var(--pink-d)}.cs .adv-gold{--dc:#C98A12;--dcd:#8F5F06}
-.cs .adv-num{font:700 clamp(32px,4.2vw,50px)/1 'Playfair Display',Georgia,serif;color:var(--cream);text-shadow:2px 3px 0 var(--dcd);position:relative;z-index:1}
-.cs .adv-wreath{width:44%;aspect-ratio:1;border-radius:50%;border:7px dotted #9ee3c6;box-shadow:0 0 0 4px #1d6b4b inset,0 0 0 2px #1d6b4b;margin-bottom:8px;position:relative}
-.cs .adv-wreath:after{content:'';position:absolute;bottom:-9px;left:50%;width:18px;height:12px;transform:translateX(-50%);background:radial-gradient(circle at 25% 50%,var(--gold) 0 5px,transparent 6px),radial-gradient(circle at 75% 50%,var(--gold) 0 5px,transparent 6px)}
-.cs .adv-pink .adv-wreath{border-color:#ffd1e3;box-shadow:0 0 0 4px #7a1f4b inset,0 0 0 2px #7a1f4b}
-.cs .adv-knob{position:absolute;right:12%;top:55%;width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6cf,var(--gold) 60%,#8f5f06);box-shadow:1px 1px 0 #00000040}
-.cs .adv-star .adv-door-front{background:radial-gradient(circle at 50% 30%,#FFE8A355 0 18%,transparent 19%),repeating-linear-gradient(90deg,transparent 0 46px,#ffffff14 46px 48px),linear-gradient(160deg,#ffffff30,transparent 50%,#00000030),var(--dc)}.cs .adv-star .adv-num{font-size:64px}.cs .adv-star .adv-num:after{content:'Christmas';display:block;font:30px/1 'Nanum Pen Script',cursive;color:#FFF4C9;text-shadow:none}
-.cs .adv-star .adv-wreath{display:none}
-.cs .adv-star .adv-num:before{content:'★';display:block;font-size:.8em;color:#FFF4C9;text-shadow:0 0 18px #fff3b0}
+.cs .adv-star-badge{position:relative;width:44px;height:44px;display:flex;align-items:center;justify-content:center;transform:rotate(-6deg);filter:drop-shadow(0 2px 2px #00000040)}
+.cs .adv-star-badge svg{position:absolute;inset:0;width:100%;height:100%}
+.cs .adv-star-badge path{fill:#FFFCF6;stroke:var(--gold);stroke-width:6;stroke-linejoin:round;transition:fill .5s}
+.cs .adv-star-num{position:relative;top:7%;font:700 17px/1 'Playfair Display',Georgia,serif;color:var(--sapphire)}
+.cs .adv-star-badge.is-on path{fill:var(--gold);stroke:#FFF4C9}
+.cs .adv-star-badge.is-on .adv-star-num{color:var(--ink)}
+.cs .adv-star-badge.is-on{filter:drop-shadow(0 0 10px #F4CD70) drop-shadow(0 3px 3px #2a1a0a55);animation:adv-star-pop .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes adv-star-pop{0%{transform:scale(.6) rotate(-30deg)}100%{transform:scale(1) rotate(-6deg)}}
 .cs .adv-door:hover .adv-door-front{transform:rotateY(-14deg)}
-.cs .adv-door.is-open .adv-door-front{transform:rotateY(-112deg);box-shadow:inset 0 0 0 4px #ffffff22,inset 0 0 0 7px var(--dcd),-6px 6px 0 var(--dcd)}
-.cs .adv-door.is-locked .adv-door-front{filter:saturate(.75)}
-.cs .adv-round .adv-wreath{visibility:hidden}.cs .adv-round .adv-door-front:after{top:16%;width:46%}.cs .adv-square .adv-door-front:before{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,transparent 44%,var(--gold) 44% 56%,transparent 56%),linear-gradient(transparent 44%,var(--gold) 44% 56%,transparent 56%);opacity:.92;pointer-events:none}.cs .adv-square .adv-wreath{border:0;box-shadow:none;width:54%;background:radial-gradient(ellipse 45% 32% at 28% 50%,var(--gold-l) 0 60%,var(--gold) 61% 100%,transparent 101%),radial-gradient(ellipse 45% 32% at 72% 50%,var(--gold-l) 0 60%,var(--gold) 61% 100%,transparent 101%);z-index:1;margin-top:-6%}.cs .adv-square .adv-wreath:after{bottom:auto;top:50%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:var(--gold)}.cs .adv-square .adv-num{background:var(--dc);padding:2px 10px;border-radius:8px}
-.cs .adv-door.is-today .adv-door-front{animation:adv-glow 1.8s ease-in-out infinite}
+.cs .adv-door.is-open .adv-door-front{transform:rotateY(-108deg)}
+.cs .adv-door.is-locked .adv-door-front img{filter:saturate(.82)}
+.cs .adv-door.is-today{animation:adv-glow 1.8s ease-in-out infinite}
 .cs .adv-door.is-today:after{content:'Today!';position:absolute;top:-14px;right:-10px;z-index:4;background:var(--gold);color:var(--ink);font:800 12px/1 Jost,Arial,sans-serif;padding:7px 10px;border-radius:999px;transform:rotate(8deg);box-shadow:2px 2px 0 var(--pink)}
-.cs .adv-door.is-current{outline:3px dashed var(--gold);outline-offset:6px}
-.cs .adv-door.is-done .adv-door-inside:after{content:'★';position:absolute;top:8px;right:10px;color:var(--gold);font-size:20px}
-@keyframes adv-glow{0%,100%{filter:none}50%{filter:brightness(1.18) drop-shadow(0 0 12px #F4CD70)}}
+.cs .adv-door.is-current{outline:3px dashed var(--gold);outline-offset:8px}
+@keyframes adv-glow{0%,100%{filter:none}50%{filter:brightness(1.12) drop-shadow(0 0 14px #F4CD70)}}
 .cs .adv-door.is-wiggle .adv-door-front{animation:adv-wiggle .5s}
 @keyframes adv-wiggle{0%,100%{transform:rotate(0)}20%{transform:rotate(-4deg)}40%{transform:rotate(4deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(2deg)}}
-.cs .adv-status{text-align:center;font:700 18px/1.4 Jost,Arial,sans-serif;color:var(--pink-d);min-height:1.5em;margin:0 auto 6px}
+.cs .adv-trk-count{text-align:center;font:26px/1.2 'Nanum Pen Script',cursive;color:var(--pink-d);margin:0 auto 6px}.cs .adv-status{text-align:center;font:700 18px/1.4 Jost,Arial,sans-serif;color:var(--pink-d);min-height:1.5em;margin:0 auto 6px}
 .cs .adv-hint{text-align:center;font-size:15px;max-width:640px;margin:0 auto;color:#5b4663}
 
 /* the devotion */
@@ -113,18 +109,6 @@
 .cs .adv-done-note{font:22px/1 'Nanum Pen Script',cursive;color:#8a6a2a}
 .cs .adv-nav{max-width:900px;margin:0 auto}
 
-/* tracker */
-.cs .adv-tracker{padding:54px 0 64px;background:linear-gradient(160deg,var(--peacock-d),var(--sapphire-d));color:var(--cream);text-align:center}
-.cs .adv-tracker h2{color:var(--cream)}
-.cs .adv-tracker p{margin:0 auto 18px;max-width:620px}
-.cs .adv-stars{list-style:none;padding:0;margin:20px auto;display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:center;max-width:760px}
-.cs .adv-stars li{margin:0;display:flex;flex-direction:column;align-items:center;width:44px}
-.cs .adv-trk-star{font-size:34px;line-height:1;color:transparent;-webkit-text-stroke:1.5px #F4CD70;transition:color .4s,transform .4s}
-.cs .adv-trk-big{font-size:52px}
-.cs .adv-trk-star.is-on{color:var(--gold);-webkit-text-stroke:0;transform:rotate(-8deg) scale(1.08);text-shadow:0 0 14px #F4CD7099}
-.cs .adv-trk-n{font-size:11px;opacity:.8}
-.cs .adv-trk-count{font:26px/1.2 'Nanum Pen Script',cursive;color:var(--gold-l)}
-
 .cs .adv-take{padding:64px 0;background:var(--blush)}
 .cs .adv-take img{max-width:420px;margin:auto}
 
@@ -132,6 +116,51 @@
 .adv-sky{position:fixed;inset:0;pointer-events:none;z-index:50}
 
 @media(max-width:860px){.cs .adv-doors{grid-template-columns:repeat(4,1fr);gap:16px}.cs .adv-grid,.cs .adv-gcols{grid-template-columns:1fr;gap:10px}.cs .adv-day{padding:26px 22px}}
-@media(max-width:560px){.cs .adv-doors{grid-template-columns:repeat(3,1fr);gap:14px}.cs .adv-slot.adv-star{grid-column:span 3;aspect-ratio:5/2}.cs .adv-hero{padding:70px 0 40px}.cs .adv-peek{font-size:19px}.cs .adv-wreath{border-width:5px}.cs .adv-door.is-today:after{right:-4px}.cs .adv-delight-text{font-size:26px}}
+@media(max-width:560px){.cs .adv-band{height:40px}.cs .adv-star-badge{width:34px;height:34px}.cs .adv-star-num{font-size:14px}.cs .adv-door{padding:0 4px 4px}.cs .adv-in-verse{display:none}.cs .adv-in-title{font-size:12px}.cs .adv-in-ref{font-size:8px}.cs .adv-doors{grid-template-columns:repeat(3,1fr);gap:14px}.cs .adv-hero{padding:70px 0 40px}.cs .adv-peek{font-size:19px}.cs .adv-door.is-today:after{right:-4px}.cs .adv-delight-text{font-size:26px}}
 @media(prefers-reduced-motion:reduce){.adv-bulb,.cs .adv-door.is-today .adv-door-front{animation:none}.cs .adv-door-front{transition:none}.cs .adv-day.is-revealed .adv-delight{animation:none}}
-@media print{.adv-garland,.adv-tools,.adv-wall,.adv-tracker,.adv-nav,.adv-pass-actions,.adv-done{display:none!important}.adv-day[hidden]{display:block!important}}
+@media print{.adv-garland,.adv-tools,.adv-wall,.adv-nav,.adv-pass-actions,.adv-done{display:none!important}.adv-day[hidden]{display:block!important}}
+
+/* day card: pops up over the calendar when a door opens */
+.js-adv .adv-story{position:fixed;inset:0;z-index:1000;display:none;overflow-y:auto;padding:28px 14px 40px;background:#0f1d3fcc;backdrop-filter:blur(3px)}
+.js-adv .adv-story.is-open{display:block}
+.js-adv body.adv-locked{overflow:hidden}
+.js-adv .adv-story .adv-day{margin:0 auto 16px;animation:adv-card-in .55s cubic-bezier(.3,1.3,.5,1)}
+@keyframes adv-card-in{0%{transform:translateY(30px) scale(.94) rotate(-1deg);opacity:0}100%{transform:none;opacity:1}}
+.js-adv .adv-story .adv-nav{position:sticky;bottom:0;background:#FFFCF6;border-radius:999px;padding:8px;box-shadow:0 8px 24px #0003;max-width:640px}
+.cs .adv-close{display:none}
+.js-adv .adv-close{display:flex;position:absolute;top:12px;right:12px;width:46px;height:46px;border-radius:50%;border:0;background:var(--cream);color:var(--sapphire);font:400 30px/1 Georgia,serif;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 0 var(--gold);z-index:2}
+.cs .adv-close:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cs .adv-day-door{float:right;width:150px;height:auto;margin:30px 0 14px 22px;border-radius:8px;box-shadow:0 0 0 3px #fffaf0,0 0 0 5px var(--dc),6px 8px 0 var(--dcd);transform:rotate(3deg)}
+.cs .adv-day{padding-top:44px}
+.cs .adv-margin{clear:both;font:28px/1.1 'Nanum Pen Script',cursive;color:var(--teal-d);text-align:center;transform:rotate(-2deg);margin:26px auto 6px}
+
+/* candles */
+.cs .adv-candles{display:flex;align-items:flex-end;gap:10px;padding:12px 16px 8px;background:radial-gradient(ellipse at 50% 100%,#1d6b4b 0 55%,transparent 56%);border-radius:12px;flex-shrink:0}
+.cs .adv-candle{position:relative;display:flex;flex-direction:column;align-items:center;width:22px;height:64px;border-radius:4px 4px 2px 2px;background:linear-gradient(90deg,#6E3FA0,#8E5CC4 40%,#5B3A8C)}
+.cs .adv-candle-pink{background:linear-gradient(90deg,#D9467F,#F27AAD 40%,#A8285C)}
+.cs .adv-candle-white{height:78px;width:26px;background:linear-gradient(90deg,#efe7da,#fffdf7 40%,#d8cdbb)}
+.cs .adv-flame{position:absolute;top:-20px;left:50%;width:12px;height:18px;margin-left:-6px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff8d6,#FFC94A 45%,#FF7A1A);opacity:0;transform-origin:50% 100%}
+.cs .is-lit .adv-flame{opacity:1;animation:adv-flicker 1.4s ease-in-out infinite;box-shadow:0 0 16px 6px #FFC94A66}
+@keyframes adv-flicker{0%,100%{transform:scale(1) rotate(-2deg)}50%{transform:scale(1.1,.92) rotate(3deg)}}
+.cs .adv-candle-name{position:absolute;bottom:-18px;font:800 9px/1 Jost,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:inherit;white-space:nowrap}
+.cs .adv-gathering .adv-candles{float:right;margin:0 0 20px 20px;background:radial-gradient(ellipse at 50% 100%,#ffffff22 0 55%,transparent 56%)}
+
+/* ritual */
+.cs .adv-ritual{margin:30px 0 6px;padding:24px 26px 20px;border-radius:14px;background:linear-gradient(160deg,#FFF4DC,#FBE0EC);border:2px solid #F1DDA0}
+.cs .adv-ritual-head{display:flex;gap:22px;align-items:center;margin-bottom:8px}
+.cs .adv-ritual .adv-candles{padding-bottom:22px;color:#5b4663}
+.cs .adv-ritual h3{color:var(--sapphire);font-size:28px;margin:4px 0 8px}
+.cs .adv-ritual p{font-size:16px}
+.cs .adv-ritual h4{font:800 12px/1.4 Jost,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-d);margin:16px 0 6px}
+.cs .adv-ritual .adv-gtag{color:var(--pink-d)}
+.cs .adv-ritual .adv-say dt{color:var(--pink-d)}
+.cs .adv-ritual cite{font-style:normal;font-size:13px;color:#5b4663}
+.cs .adv-gathering .adv-candle-name{color:var(--cream)}
+@media(max-width:620px){.cs .adv-day-door{width:96px;margin:36px 0 10px 14px}.cs .adv-ritual-head{flex-direction:column;align-items:flex-start}.js-adv .adv-story{padding:10px 6px 30px}.cs .adv-gathering .adv-candles{float:none;margin:0 0 18px}}
+@media(prefers-reduced-motion:reduce){.cs .is-lit .adv-flame,.js-adv .adv-story .adv-day{animation:none}}
+
+@media(max-width:620px){.js-adv .adv-story .adv-nav{gap:6px;padding:6px;flex-wrap:nowrap}.js-adv .adv-story .adv-nav .adv-btn{min-height:44px;padding:10px 12px;font-size:14px}.js-adv .adv-story .adv-nav [data-adv-close]{display:none}.cs .adv-nav-long{display:none}}
+@media(max-width:560px){.cs .adv-doors .adv-slot:last-child{grid-column:2}}
+
+.adv-locked .phone-tab-bar{display:none!important}
+.js-adv .adv-story{z-index:100000}
