@@ -1,0 +1,66 @@
+// /sunshine-mail-sample: one complete illustrated Sunshine Mail letter with every section a subscriber gets.
+// Content lives in sunshine-sample-issue.json, which also feeds the Kit email build (email/build-email.cjs),
+// so the web sample and the email stay word-for-word the same.
+const fs = require('fs'), path = require('path');
+
+module.exports = function sunshineSample(out) {
+  const file = path.join(out, 'sunshine-mail-sample.html');
+  if (!fs.existsSync(file)) return;
+  const d = JSON.parse(fs.readFileSync(path.join(__dirname, 'sunshine-sample-issue.json'), 'utf8'));
+  const p = list => list.map(t => `<p>${t}</p>`).join('');
+  const band = (cls, num, label, kicker) =>
+    `<header class="ssl-band ssl-${cls}"><span class="ssl-band-paint" aria-hidden="true"></span><span class="ssl-band-num" aria-hidden="true">${num}</span><h2>${label}</h2><p class="ssl-kicker">${kicker}</p></header>`;
+
+  const letter =
+    `<article class="ssl-letter" aria-labelledby="ssl-title">` +
+    `<div class="ssl-paper">` +
+    `<header class="ssl-mast">` +
+    `<p class="ssl-brand"><img src="assets/wordmark-opt.webp" alt="Chaotic Sunshine" width="900" height="300"></p>` +
+    `<p class="ssl-mast-title" aria-hidden="true"><span>Sunshine Mail</span><span class="ssl-sun">✷</span></p>` +
+    `<p class="ssl-issue">${d.issue} · A monthly letter from Amy Grace · ${d.passage}</p>` +
+    `<h1 id="ssl-title">${d.title.replace('cover letter.', '<em>cover letter.</em>')}</h1>` +
+    `</header>` +
+    `<figure class="ssl-art"><img src="${d.art}" alt="${d.artAlt}" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>${d.caption}</figcaption></figure>` +
+
+    `<section class="ssl-section" aria-labelledby="ssl-letter-h">` +
+    `<header class="ssl-band ssl-pink"><span class="ssl-band-paint" aria-hidden="true"></span><span class="ssl-band-num" aria-hidden="true">1</span><h2 id="ssl-letter-h">The letter</h2><p class="ssl-kicker">${d.letter.kicker}</p></header>` +
+    `<p class="ssl-hello">${d.letter.hello}</p>${p(d.letter.paragraphs)}</section>` +
+
+    `<section class="ssl-section" aria-labelledby="ssl-disc-h">` +
+    band('teal', '2', 'A Bible discovery', d.discovery.kicker).replace('<h2>', '<h2 id="ssl-disc-h">') +
+    `<h3 class="ssl-title">${d.discovery.title}</h3>${p(d.discovery.paragraphs)}` +
+    `<div class="ssl-questions"><h4>${d.discovery.questionsTitle}</h4><ol>${d.discovery.questions.map(q => `<li>${q}</li>`).join('')}</ol></div></section>` +
+
+    `<section class="ssl-section" aria-labelledby="ssl-make-h">` +
+    band('sapphire', '3', 'Make something', d.make.kicker).replace('<h2>', '<h2 id="ssl-make-h">') +
+    `<div class="ssl-card"><h3 class="ssl-title">${d.make.title}</h3><p class="ssl-time">${d.make.time}</p><ol>${d.make.steps.map(s => `<li>${s}</li>`).join('')}</ol></div></section>` +
+
+    `<section class="ssl-section" aria-labelledby="ssl-quest-h">` +
+    band('emerald', '4', 'Side quest', d.quest.kicker).replace('<h2>', '<h2 id="ssl-quest-h">') +
+    `<div class="ssl-ticket"><h3 class="ssl-title">${d.quest.title}</h3><p class="ssl-time">${d.quest.intro}</p><ul>${d.quest.options.map(o => `<li>${o}</li>`).join('')}</ul></div></section>` +
+
+    `<aside class="ssl-verse" aria-label="A verse to carry"><p class="ssl-verse-label">A verse to carry</p><blockquote><p>“${d.verse.text}”</p></blockquote><p class="ssl-verse-ref">${d.verse.ref}</p></aside>` +
+    `<div class="ssl-sign"><p class="ssl-signoff">${d.signoff}</p><p class="ssl-name">${d.name} <span aria-hidden="true">♡</span></p><p class="ssl-ps">${d.ps}</p></div>` +
+    `</div></article>`;
+
+  const body =
+    `<section class="ssl-stage"><div class="wrap">` +
+    `<p class="ssl-intro">Here’s a whole Sunshine Mail letter, start to finish. Every month brings a letter from Amy, a Bible discovery, something to make and a side quest.</p>` +
+    letter +
+    `<p class="ssl-cta"><a class="button" href="/subscribe#sunday-letter">Send me Sunshine Mail, free →</a><small>One letter a month. Unsubscribe anytime.</small></p>` +
+    `</div></section>`;
+
+  let html = fs.readFileSync(file, 'utf8');
+  const start = html.indexOf('<div class="cs legacy-content">');
+  const end = html.indexOf('</main>', start);
+  if (start < 0 || end < 0) throw Error('sunshine-sample: page structure changed');
+  html = html.slice(0, start) + `<div class="cs legacy-content ssl-page">${body}</div>` + html.slice(end);
+  html = html.replace('</head>', '<link rel="stylesheet" href="/sunshine-sample.css"></head>');
+  fs.writeFileSync(file, html);
+  fs.copyFileSync(path.join(__dirname, 'sunshine-sample.css'), path.join(out, 'sunshine-sample.css'));
+  const emailDir = path.join(__dirname, 'email', 'images');
+  if (fs.existsSync(emailDir)) {
+    fs.mkdirSync(path.join(out, 'email'), { recursive: true });
+    for (const f of fs.readdirSync(emailDir)) fs.copyFileSync(path.join(emailDir, f), path.join(out, 'email', f));
+  }
+};

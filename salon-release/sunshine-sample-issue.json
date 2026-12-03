@@ -1,0 +1,66 @@
+{
+  "issue": "A sample letter",
+  "title": "Your prayer can lose the cover letter.",
+  "subject": "Your prayer can lose the cover letter",
+  "preview": "A three-word discovery in Romans 8, a five-minute art experiment, and a side quest for this week.",
+  "passage": "Romans 8:12–17",
+  "art": "assets/29-editorial-refresh/prayer-cover-letter-illustration.webp",
+  "artEmail": "prayer-cover-letter-illustration.jpg",
+  "artAlt": "A jewel-tone illustrated typewriter, a curled cover letter, an open journal, a cobalt mug and a plum pen. A taped note says formalities optional.",
+  "caption": "Formalities optional.",
+  "letter": {
+    "kicker": "Thoughtful devotions for the beautifully messy days we actually have",
+    "hello": "Hey Sunshine Friend!",
+    "paragraphs": [
+      "Confession: I have caught myself drafting a prayer like a work email. Polite opening. A sentence about how busy everyone must be. A careful reason for taking up God’s time. Then, finally, the thing I actually needed to say.",
+      "<mark>“I hope this finds You well”</mark> is a lovely greeting. God probably does not need the update.",
+      "This month we’re sitting with Romans 8:12–17. Paul says the Spirit brings us into God’s family and teaches us to call Him Father. Family members don’t submit an application to come in the kitchen. They just walk in and say what’s going on.",
+      "If “Father” is a tender word for you, take your time. You can tell God that, too. That counts as praying."
+    ]
+  },
+  "discovery": {
+    "kicker": "Beautifully unexpected Bible discoveries",
+    "title": "The word Jesus prayed on His hardest night",
+    "paragraphs": [
+      "Paul wrote Romans in Greek. But in verse 15 he keeps one small word in Aramaic, the language of home: <mark>Abba</mark>. It’s the word a child uses for a dad.",
+      "That word shows up only three times in the whole New Testament. The first is Mark 14:36, in the garden of Gethsemane, the night before the cross. Jesus, overwhelmed, falls to the ground and prays, “Abba, Father.” No cover letter. Just the truth.",
+      "Then Paul uses it twice more (Romans 8:15 and Galatians 4:6) to say the Spirit puts that same word in our mouths. The prayer Jesus prayed on His worst night is the prayer we’re invited to pray on ours.",
+      "And verse 17 goes one step further: we are heirs. In Paul’s world an adopted child took the family name and a full share of the inheritance. You are family in God’s house, with a seat at the table."
+    ],
+    "questionsTitle": "Good questions to sit with",
+    "questions": [
+      "What do you usually say before you get to the real thing in prayer?",
+      "Jesus prayed “Abba” on His hardest night. What does that tell you about the kind of prayer that’s welcome on yours?",
+      "Where are you still acting like hired help in God’s house instead of family?"
+    ]
+  },
+  "make": {
+    "kicker": "Creative experiments for ordinary days",
+    "title": "Cross out the cover letter",
+    "time": "About 5 minutes · a card and a pen",
+    "steps": [
+      "On an index card, write the polite opening you tend to use with God. Make it as formal as you like.",
+      "Draw one bold line through all of it. Enjoy that part.",
+      "Underneath, write two words in big letters: Abba, Father.",
+      "Add one honest sentence: “Here is what I’m carrying.” Leave it unfinished if you need to.",
+      "Doodle a tiny envelope with no stamp. Family mail doesn’t need postage. Tuck the card in your Bible at Romans 8."
+    ]
+  },
+  "quest": {
+    "kicker": "Real-life faith, side quests & encouragement",
+    "title": "The no-preamble week",
+    "intro": "Pick one. Do it this week. Bring back a story.",
+    "options": [
+      "<strong>The red-light prayer.</strong> At the next red light, pray one sentence with no warm-up. Start with “Abba.”",
+      "<strong>The honest text.</strong> Send a friend a message with no small talk first: “Thinking of you. How are you really?”",
+      "<strong>The kitchen-table welcome.</strong> Invite someone over this week and tell them not to bring anything."
+    ]
+  },
+  "verse": {
+    "text": "For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father.",
+    "ref": "Romans 8:15 · KJV"
+  },
+  "signoff": "Till next time,",
+  "name": "Amy",
+  "ps": "P.S. Hit reply and tell me the one sentence you prayed. I read every letter that comes back."
+}
