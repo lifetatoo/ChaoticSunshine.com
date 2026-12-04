@@ -409,4 +409,4 @@ if (missingAssets.length || absent.length) process.exitCode = 1;
 
 // Advanced-mode feedback endpoint; only the API route invokes the Worker.
 fs.copyFileSync(path.join(base,'cloudflare/feedback-worker.mjs'),path.join(out,'_worker.js'));
-fs.writeFileSync(path.join(out,'_routes.json'),JSON.stringify({version:1,include:['/api/feedback'],exclude:[]},null,2));
+fs.writeFileSync(path.join(out,'_routes.json'),JSON.stringify({version:1,include:['/api/feedback','/api/subscribe'],exclude:[]},null,2));

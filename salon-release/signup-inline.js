@@ -27,6 +27,52 @@
     form.replaceChildren(box);
     box.focus();
   }
+  // Spam protection: when a Turnstile site key is set, each signup form gets a quiet Cloudflare check
+  // and signups go through /api/subscribe, which verifies the check before adding anyone to Kit.
+  var SITEKEY = window.CS_TURNSTILE_SITEKEY || '';
+  var widgets = new WeakMap(), protectedMode = !!SITEKEY;
+  function mountChecks() {
+    if (!window.turnstile) return;
+    document.querySelectorAll('form').forEach(function (form) {
+      if (!KIT.test(form.action) || widgets.has(form)) return;
+      var slot = document.createElement('div');
+      slot.className = 'signup-check';
+      var button = form.querySelector('button[type="submit"], button:not([type])');
+      if (button && button.parentNode) button.parentNode.insertBefore(slot, button); else form.appendChild(slot);
+      try { widgets.set(form, window.turnstile.render(slot, { sitekey: SITEKEY, action: 'subscribe', appearance: 'interaction-only', size: 'flexible' })); } catch (e) {}
+    });
+  }
+  if (protectedMode) {
+    window.csTurnstileReady = mountChecks;
+    var tag = document.createElement('script');
+    tag.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=csTurnstileReady';
+    tag.async = true; tag.defer = true;
+    document.head.appendChild(tag);
+    new MutationObserver(function () { mountChecks(); }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+  function sendProtected(form, button, label, status, name, fallback) {
+    var data = new FormData(form), id = widgets.get(form);
+    var token = id !== undefined && window.turnstile ? window.turnstile.getResponse(id) : '';
+    if (!token) {
+      if (button) { button.disabled = false; button.textContent = label; }
+      status.textContent = 'One moment while a quick spam check finishes, then tap the button again.';
+      return;
+    }
+    fetch('/api/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ email: String(data.get('email_address') || ''), first_name: String(data.get('fields[first_name]') || ''), website: String(data.get('website') || ''), token: token }) })
+      .then(function (r) { return r.json().then(function (res) { return { code: r.status, res: res }; }); })
+      .then(function (x) {
+        if (x.res && x.res.ok) { thank(form, name); return; }
+        if (x.code === 503 && x.res && x.res.error === 'not-configured') { protectedMode = false; fallback(); return; }
+        if (button) { button.disabled = false; button.textContent = label; }
+        status.textContent = (x.res && x.res.error) || 'Something went sideways. Please try again.';
+        try { window.turnstile.reset(id); } catch (e) {}
+      })
+      .catch(function () {
+        if (button) { button.disabled = false; button.textContent = label; }
+        status.textContent = 'Sunshine Mail could not be reached. Please try again in a minute.';
+      });
+  }
   document.addEventListener('submit', function (event) {
     var form = event.target;
     if (!(form instanceof HTMLFormElement) || !KIT.test(form.action) || event.defaultPrevented) return;
@@ -40,6 +86,7 @@
     var data = new FormData(form);
     var name = String(data.get('fields[first_name]') || '').trim().split(/\s+/)[0];
     function fallback() { HTMLFormElement.prototype.submit.call(form); }
+    if (protectedMode) { sendProtected(form, button, label, status, name, fallback); return; }
     fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
       .then(function (r) { return r.json(); })
       .then(function (res) {

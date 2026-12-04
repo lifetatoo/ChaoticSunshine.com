@@ -41,14 +41,14 @@ async function main(){
   assert.ok(/\/freebies(\.html)?$/.test(page.url()));
  });
  add('U02','Devotional reader and next-page navigation',async(page)=>{
-  await open(page,'soul-snack-01.html');
+  await open(page,'your-prayer-does-not-need-a-cover-letter.html');
   assert.ok((await page.locator('main').innerText()).includes('Your Prayer'));
   await page.locator('#reading-toggle').click();
   assert.equal(await page.locator('#reading-toggle').getAttribute('aria-pressed'),'true');
   await page.locator('#reading-toggle').click();
   assert.equal(await page.locator('#reading-toggle').getAttribute('aria-pressed'),'false');
-  await page.locator('a:is([href^="soul-snack-02.html"],[href^="/soul-snack-02"])').first().click();
-  assert.ok(/\/soul-snack-02(\.html)?(#|$)/.test(page.url()));
+  await page.locator('a:is([href^="the-scoreboard-is-closed.html"],[href^="/the-scoreboard-is-closed"])').first().click();
+  assert.ok(/\/the-scoreboard-is-closed(\.html)?(#|$)/.test(page.url()));
   assert.ok((await page.locator('main').innerText()).length>300);
  });
  add('U03','Library doors, search and empty result',async(page)=>{
@@ -224,7 +224,7 @@ async function main(){
   await page.waitForFunction(()=>document.querySelector('#cs-search-coverage')?.textContent.includes('90 Soul Snacks'));
   await field.fill('Romans 8:15');
   await page.waitForFunction(()=>document.querySelector('#cs-search-status')?.textContent.includes('matching resources'));
-  const verse=page.locator('#cs-search-results a[href$="soul-snack-01"]');
+  const verse=page.locator('#cs-search-results a[href$="your-prayer-does-not-need-a-cover-letter"]');
   assert.ok(await verse.count(),'Romans 8:15 must find Romans 8:12–17 by reference range');
   await field.fill('perfectionism');
   await page.waitForFunction(()=>document.querySelector('#cs-search-status')?.textContent.includes('matching resources'));
@@ -254,7 +254,7 @@ async function main(){
  }
  // No-JavaScript fallback should never hide all of the core content.
  const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
- for(const slug of ['index.html','freebies.html','soul-snack-01.html','welcome.html','subscribe.html']){
+ for(const slug of ['index.html','freebies.html','your-prayer-does-not-need-a-cover-letter.html','welcome.html','subscribe.html']){
   const page=await nojs.newPage();
   try{
    await open(page,slug);

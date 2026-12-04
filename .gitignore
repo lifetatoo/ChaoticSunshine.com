@@ -491,3 +491,4 @@ source/**
 .openai/
 !source/assets/29-editorial-refresh/prayer-cover-letter-illustration-opt.webp
 !source/assets/30-journal-studio/hand-drawn-lessons-v2-opt.webp
+salon-release/page-dates.build.json

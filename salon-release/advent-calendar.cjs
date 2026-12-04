@@ -22,7 +22,7 @@ module.exports = function adventCalendar(out) {
     return `<li class="adv-slot"><button type="button" class="adv-door adv-${colors[n - 1]}" data-adv-door="${n}" aria-label="Door ${n}: ${esc(weekday(n))}, December ${n}" aria-controls="day-${n}">` +
       `<span class="adv-band" aria-hidden="true"><span class="adv-star-badge" data-adv-star="${n}">${doorStar}<span class="adv-star-num">${n}</span></span></span>` +
       `<span class="adv-door-box"><span class="adv-door-inside" aria-hidden="true"><span class="adv-in-title">${esc(d.title)}</span><span class="adv-in-verse">“${esc(snippet(d.verse))}”</span><span class="adv-in-ref">${esc(d.ref)}</span></span>` +
-      `<span class="adv-door-front" aria-hidden="true"><img src="assets/advent-door-${nn}.webp" alt="" width="430" height="448" decoding="async"${n > 10 ? ' loading="lazy"' : ''}></span></span></button></li>`;
+      `<span class="adv-door-front" aria-hidden="true"><img src="assets/advent-door-${nn}.webp" alt="Painted Advent door number ${n}" width="430" height="448" decoding="async"${n > 10 ? ' loading="lazy"' : ''}></span></span></button></li>`;
   }).join('');
 
   const weekOf = n => n <= 7 ? 1 : n <= 14 ? 2 : n <= 21 ? 3 : n <= 24 ? 4 : 5;
@@ -56,7 +56,7 @@ module.exports = function adventCalendar(out) {
     const passText = `${d.passOn} (From O Come, All Ye Tired, a free Advent calendar: https://chaoticsunshine.com/advent#day-${n})`;
     return `<article class="adv-day adv-${colors[n - 1]}" id="day-${n}" data-adv-day="${n}" aria-labelledby="day-${n}-title">` +
       `<button type="button" class="adv-close" data-adv-close aria-label="Close and go back to the doors">×</button>` +
-      `<img class="adv-day-door" src="assets/advent-door-${String(n).padStart(2, '0')}.webp" alt="" width="430" height="448" loading="lazy" decoding="async">` +
+      `<img class="adv-day-door" src="assets/advent-door-${String(n).padStart(2, '0')}.webp" alt="Painted Advent door number ${n}" width="430" height="448" loading="lazy" decoding="async">` +
       `<div class="adv-day-top"><span class="adv-pill adv-${colors[n - 1]}">Day ${n} of 25 · ${esc(d.theme)}</span><span class="adv-sleeps">${sleeps ? `${sleeps} sleep${sleeps === 1 ? '' : 's'} till Christmas` : 'Merry Christmas!'}</span></div>` +
       `<h2 id="day-${n}-title" tabindex="-1">No. ${n}: ${esc(d.title)}</h2>` +
       `<p class="adv-date">${esc(weekday(n))}, December ${n} · about 5 minutes${d.story ? ` · Whole story: <a href="${gateway(d.story)}" target="_blank" rel="noopener">${esc(d.story)}</a>` : ''}</p>` +
