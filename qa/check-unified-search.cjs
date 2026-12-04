@@ -11,7 +11,7 @@ assert.equal(d.coverage.pocketCards,72,'72 curated pocket invitations required')
 assert.ok(d.coverage.pdfIndexedPages>0,'guide source-page results required');
 assert.ok(d.records.length>200,'search index lacks full site');
 assert.equal(new Set(d.records.map(x=>x.id)).size,d.records.length,'duplicate result IDs');
-assert.ok(d.records.some(x=>x.id==='soul-snack-01'&&x.reference.includes('Romans 8')),'scripture source lost');
+assert.ok(d.records.some(x=>x.id==='your-prayer-does-not-need-a-cover-letter'&&x.reference.includes('Romans 8')),'scripture source lost');
 assert.ok(d.records.filter(x=>x.type==='Guide page').every(x=>x.page>0),'page number missing');
 assert.ok(html.includes('id="cs-unified-search"'),'accessible search not on site directory');
 assert.ok(html.includes('unified-search.js')&&html.includes('unified-search.css'),'search code not shipped');

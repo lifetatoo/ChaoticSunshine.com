@@ -30,7 +30,7 @@ const server=http.createServer((req,res)=>{
  browser=await chromium.launch({executablePath,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
  const axe=fs.readFileSync(require.resolve('axe-core/axe.min.js'),'utf8');
  const profiles=[{key:'desktop',width:1440,height:900},{key:'tablet-large',width:1024,height:850},{key:'tablet',width:768,height:900},{key:'mobile',width:390,height:844},{key:'tiny',width:320,height:700}];
- const slugs=['index','start','freebies','soul-snacks','teaching-shelf','side-quests','daily-cabinet','make','try','share','subscribe','about','site-map','welcome','soul-snack-02','table-talks-guide'];
+ const slugs=['index','start','freebies','soul-snacks','teaching-shelf','side-quests','daily-cabinet','make','try','share','subscribe','about','site-map','welcome','the-scoreboard-is-closed','table-talks-guide'];
  for(const profile of profiles){
   const ctx=await browser.newContext({viewport:{width:profile.width,height:profile.height},deviceScaleFactor:1,reducedMotion:'reduce'});
   const page=await ctx.newPage(),errors=[];
@@ -62,7 +62,7 @@ const server=http.createServer((req,res)=>{
     if(dock.position!=='fixed'||Math.abs(dock.bottom)>3)report.findings.push({slug,profile:profile.key,error:'Bottom navigation not fixed to screen',dock});
     if(await page.locator('.phone-tab-bar a:is([href="site-map.html"],[href="/site-map"])').count()!==1)report.findings.push({slug,profile:profile.key,error:'Explore tab missing'});
    }
-   if((['desktop','tablet','mobile'].includes(profile.key)&&['index','subscribe','freebies','side-quests','daily-cabinet','make','share','soul-snacks','soul-snack-02'].includes(slug))){
+   if((['desktop','tablet','mobile'].includes(profile.key)&&['index','subscribe','freebies','side-quests','daily-cabinet','make','share','soul-snacks','the-scoreboard-is-closed'].includes(slug))){
     const file=slug+'-'+profile.key+'.jpg';
     await page.screenshot({path:path.join(screenshots,file),type:'jpeg',quality:62,fullPage:false});
     report.visuals.push(file);

@@ -14,7 +14,7 @@ module.exports = function sunshineSample(out) {
   const letter =
     `<article class="ssl-letter" aria-labelledby="ssl-title">` +
     `<div class="ssl-paper">` +
-    `<header class="ssl-mast"><img class="ssl-mast-art" src="assets/sunshine-mail-header-art.webp" alt="" width="2048" height="1024">` +
+    `<header class="ssl-mast"><img class="ssl-mast-art" src="assets/sunshine-mail-header-art.webp" alt="Watercolor Sunshine Mail header with a tall flower and sun" width="2048" height="1024">` +
     `<p class="ssl-brand"><img src="assets/wordmark-opt.webp" alt="Chaotic Sunshine" width="900" height="300"></p>` +
     `<p class="ssl-mast-title" aria-hidden="true"><span>Sunshine Mail</span><span class="ssl-sun">✷</span></p>` +
     `<p class="ssl-issue">${d.issue} · A monthly letter from Amy Grace · ${d.passage}</p>` +
@@ -40,7 +40,7 @@ module.exports = function sunshineSample(out) {
     `<h3 class="ssl-title">${d.quest.title}</h3><figure class="ssl-quests"><img src="${d.quest.art}" alt="${d.quest.artAlt}" width="1200" height="1314" loading="lazy" decoding="async"></figure></section>` +
 
     `<aside class="ssl-verse" aria-label="A verse to carry"><p class="ssl-verse-label">A verse to carry</p><blockquote><p>“${d.verse.text}”</p></blockquote><p class="ssl-verse-ref">${d.verse.ref}</p></aside>` +
-    `<div class="ssl-sign"><p class="ssl-signoff">${d.signoff}</p><p class="ssl-name">${d.name} <span aria-hidden="true">♡</span></p><p class="ssl-ps">${d.ps}</p></div><img class="ssl-foot-art" src="assets/sunshine-mail-footer-art.webp" alt="" width="2048" height="1024" loading="lazy">` +
+    `<div class="ssl-sign"><p class="ssl-signoff">${d.signoff}</p><p class="ssl-name">${d.name} <span class="ssl-flower"><svg viewBox="-24 -32 48 84" width="30" height="52" aria-hidden="true"><path d="M0 50 V-2" stroke="#0b5d4a" stroke-width="3.5" fill="none"/><path d="M0 30 c-14 -3 -20 -12 -18 -20 c11 2 17 9 18 20z M0 40 c14 -3 20 -12 18 -20 c-11 2 -17 9 -18 20z" fill="#1c8a6a"/><circle cx="0" cy="-14" r="7.5" fill="#e0a526"/><g fill="#b0246b"><ellipse cx="0" cy="-27" rx="5.5" ry="8"/><ellipse cx="12" cy="-18" rx="5.5" ry="8" transform="rotate(72 12 -18)"/><ellipse cx="8" cy="-3" rx="5.5" ry="8" transform="rotate(144 8 -3)"/><ellipse cx="-8" cy="-3" rx="5.5" ry="8" transform="rotate(216 -8 -3)"/><ellipse cx="-12" cy="-18" rx="5.5" ry="8" transform="rotate(288 -12 -18)"/></g></svg></span></p><p class="ssl-ps">${d.ps}</p></div><img class="ssl-foot-art" src="assets/sunshine-mail-footer-art.webp" alt="" width="2048" height="1024" loading="lazy">` +
     `</div></article>`;
 
   const body =

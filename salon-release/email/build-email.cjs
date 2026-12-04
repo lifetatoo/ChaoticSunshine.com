@@ -5,7 +5,8 @@
 // Run: node salon-release/email/build-email.cjs
 const fs = require('fs'), path = require('path');
 const d = JSON.parse(fs.readFileSync(path.join(__dirname, '../sunshine-sample-issue.json'), 'utf8'));
-const IMG = 'https://chaoticsunshine.com/email/';
+const IMG = process.env.EMAIL_IMG_BASE || 'https://chaoticsunshine.com/email/';
+const OUT = process.env.EMAIL_OUT_DIR || __dirname;
 const C = { ink: '#1b1726', pink: '#d6337f', magenta: '#b0246b', teal: '#0e8c8c', sapphire: '#1d3c8c', emerald: '#0b5d4a', gold: '#e0a526', plum: '#5e2a84', cream: '#fffaf0' };
 const serif = "Fraunces,Georgia,'Times New Roman',serif", sans = "Jost,'Helvetica Neue',Helvetica,Arial,sans-serif";
 const mark = s => s.replace(/<mark>/g, `<span style="background-color:#f6d681;padding:0 3px;">`).replace(/<\/mark>/g, '</span>');
@@ -40,7 +41,7 @@ const content = [
     `<p style="margin:0 0 10px;font-family:${sans};font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;color:${C.pink};">A verse to carry</p>` +
     `<p style="margin:0 0 12px;font-family:${serif};font-size:21px;line-height:1.4;font-style:italic;color:${C.ink};">“${d.verse.text}”</p>` +
     `<p style="margin:0;font-family:${sans};font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;color:${C.teal};">${d.verse.ref}</p></td></tr></table>`,
-  `<p style="margin:10px 0 0;"><img src="${IMG}signoff.png" width="300" alt="Till next time, Amy" style="display:block;width:300px;max-width:60%;height:auto;border:0;"></p>`,
+  `<p style="margin:10px 0 0;"><img src="${IMG}signoff.png" width="360" alt="Till next time, Amy" style="display:block;width:360px;max-width:80%;height:auto;border:0;"></p>`,
   `<p style="margin:14px 0 0;padding-top:14px;border-top:2px dotted #c9b8d6;font-family:${sans};font-size:15px;line-height:1.6;color:#3a3348;">${d.ps}</p>`,
 ].join('\n');
 
@@ -74,8 +75,8 @@ ${body}
 </body></html>
 `;
 
-fs.writeFileSync(path.join(__dirname, 'kit-template.html'), template('{{ message_content }}'));
-fs.writeFileSync(path.join(__dirname, 'kit-issue-content.html'), content + '\n');
-fs.writeFileSync(path.join(__dirname, 'preview.html'),
+fs.writeFileSync(path.join(OUT, 'kit-template.html'), template('{{ message_content }}'));
+fs.writeFileSync(path.join(OUT, 'kit-issue-content.html'), content + '\n');
+fs.writeFileSync(path.join(OUT, 'preview.html'),
   template(content).replaceAll(IMG, 'images/').replace('{{ subscriber.first_name | default: "Sunshine Friend" }}', 'Sunshine Friend').replace('{{ unsubscribe_url }}', '#').replace('{{ address }}', '[Your mailing address from Kit settings]'));
 console.log('EMAIL_BUILD ok', { contentBytes: content.length });

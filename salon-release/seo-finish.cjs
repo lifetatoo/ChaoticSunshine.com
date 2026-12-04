@@ -175,8 +175,24 @@ module.exports = function seoFinish(out, review) {
     'assets/sunshine-envelope-shell-v1.webp': 'assets/sunshine-envelope-shell-v1-opt.webp',
     'assets/welcome-letter-v3.webp': 'assets/welcome-letter-v3-opt.webp',
     'assets/30-journal-studio/hand-drawn-lessons-v2.webp': 'assets/30-journal-studio/hand-drawn-lessons-v2-opt.webp',
-    'assets/29-editorial-refresh/prayer-cover-letter-illustration.webp': 'assets/29-editorial-refresh/prayer-cover-letter-illustration-opt.webp'
+    'assets/29-editorial-refresh/prayer-cover-letter-illustration.webp': 'assets/29-editorial-refresh/prayer-cover-letter-illustration-opt.webp',
+    // Dec 2026 speed pass: lighter "-lite" copies (originals untouched). Later entries win.
+    'assets/salon-opt.webp': 'assets/salon-lite.webp',
+    'assets/prayer-cover-letter-illustration-opt.webp': 'assets/prayer-cover-letter-illustration-lite.webp',
+    'assets/sunshine-envelope-shell-v1-opt.webp': 'assets/sunshine-envelope-shell-v1-lite.webp',
+    'assets/welcome-letter-v3-opt.webp': 'assets/welcome-letter-v3-lite.webp',
+    'assets/11-devotions/original-teaching-grid.png': 'assets/original-teaching-grid-lite.webp',
+    'assets/31-side-quest-art/mission-sheet-1.webp': 'assets/mission-sheet-1-lite.webp',
+    'assets/31-side-quest-art/mission-sheet-2.webp': 'assets/mission-sheet-2-lite.webp',
+    'assets/31-side-quest-art/mission-sheet-3.webp': 'assets/mission-sheet-3-lite.webp',
+    'assets/31-side-quest-art/mission-sheet-4.webp': 'assets/mission-sheet-4-lite.webp',
+    'assets/mission-sheet-1.webp': 'assets/mission-sheet-1-lite.webp',
+    'assets/19-web-optimized/20-author-illustration--amy-grace-tucker-addie-green-tracksuit.webp': 'assets/author-amy-grace-tucker-addie-lite.webp',
+    'assets/teaching-grid.webp': 'assets/teaching-grid-lite.webp',
+    'assets/studio-products/cover.webp': 'assets/studio-products-cover-lite.webp'
   };
+  for (const [from, to] of Object.entries(swaps)) if (swaps[to]) swaps[from] = swaps[to];
+  swaps['assets/30-journal-studio/hand-drawn-lessons-v2.webp'] = 'assets/hand-drawn-lessons-v2-lite.webp';
   const thumbs = { // small doorway images that display at 96px
     'assets/prayer-cover-letter-illustration.webp': 'assets/prayer-cover-letter-illustration-thumb.webp',
     'assets/beloved-first-cover-v4.webp': 'assets/beloved-first-cover-v4-thumb.webp'

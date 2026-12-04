@@ -9,8 +9,8 @@ const html = `<!doctype html><style>
 body{margin:0}
 #s{position:relative;width:600px;height:480px;background:#fffdf6;overflow:hidden;
  background-image:radial-gradient(#e7dcc8 1px,transparent 1.4px);background-size:18px 18px}
-.t{position:absolute;font:400 20px/1 Marker;letter-spacing:.5px}
-.h{position:absolute;font:400 22px/1.05 Hand;color:#2b2140;text-align:center}
+.t{position:absolute;font:400 22px/1 Marker;letter-spacing:.5px}
+.h{position:absolute;font:400 27px/1 Hand;color:#2b2140;text-align:center}
 .title{position:absolute;left:0;right:0;top:14px;text-align:center;font:700 24px/1 F;color:#1b1726}
 .title span{background:linear-gradient(transparent 55%,#f6d68199 55%)}
 svg{position:absolute;inset:0}
@@ -32,7 +32,7 @@ svg{position:absolute;inset:0}
  <!-- 3 called: speech bubble -->
  <path d="M392 150 h160 a14 14 0 0 1 14 14 v44 a14 14 0 0 1 -14 14 h-110 l-22 20 v-20 h-28 a14 14 0 0 1 -14 -14 v-44 a14 14 0 0 1 14 -14z" stroke="#d6337f" stroke-width="4" fill="#ffe8f1"/>
  <!-- swoop down to row 2 -->
- <path d="M478 262 C430 300 200 268 120 318 m4 -14 l-4 14 14 2" stroke="#1d3c8c" stroke-width="3"/>
+ <path d="M478 262 C430 300 250 280 170 316 m4 -14 l-4 14 14 2" stroke="#1d3c8c" stroke-width="3"/>
  <!-- 4 untied rope -->
  <path d="M60 390 C80 370 100 410 122 388 C134 376 148 380 150 392 C152 406 134 410 128 398 M140 386 C160 370 182 408 202 384" stroke="#b8862e" stroke-width="6"/>
  <path d="M208 376 l10 -8 M212 390 l12 0 M208 402 l10 8" stroke="#e0a526" stroke-width="3"/>
@@ -46,11 +46,11 @@ svg{position:absolute;inset:0}
  <path d="M336 462 h72" stroke="#8a7f6c" stroke-width="3"/>
 </svg>
 <div class="t" style="left:34px;top:94px;color:#5e2a84">1. BENT OVER</div>
-<div class="h" style="left:84px;top:244px;width:120px;text-align:left">18 years of<br>looking down</div>
+<div class="h" style="left:78px;top:236px;width:150px;text-align:left;font-size:24px">18 years of<br>looking down</div>
 <div class="t" style="left:232px;top:110px;color:#0e8c8c">2. SEEN</div>
 <div class="h" style="left:208px;top:220px;width:120px">Jesus sees<br>her first</div>
 <div class="t" style="left:420px;top:112px;color:#d6337f">3. CALLED</div>
-<div class="h" style="left:402px;top:160px;width:150px;color:#b0246b">“Woman, you are<br>set free.”</div>
+<div class="h" style="left:396px;top:162px;width:170px;color:#b0246b;font-size:24px">“Woman, you are<br>set free.”</div>
 <div class="t" style="left:70px;top:322px;color:#b8862e">4. UNTIED</div>
 <div class="h" style="left:44px;top:420px;width:190px">the same word as<br>untying a donkey</div>
 <div class="t" style="left:430px;top:330px;color:#0b5d4a">5. STANDING<br>TALL</div>
