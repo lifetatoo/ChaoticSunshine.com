@@ -111,3 +111,4 @@ fs.writeFileSync(path.join(out,'v4-public-sharing-runtime.js'),socialCode);
 require("./advent-calendar.cjs")(out);
 require("./sunshine-sample.cjs")(out);
 require("./seo-finish.cjs")(out,review);
+require("./fixit-pass.cjs")(out,review);

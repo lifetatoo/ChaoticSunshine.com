@@ -26,4 +26,39 @@ export async function receiveFeedback(request,env){
   return json({ok:true,id});
  }catch(e){return json({ok:false,error:'The letterbox could not receive your note just now.'},503);}
 }
-export default {async fetch(request,env){if(new URL(request.url).pathname==='/api/feedback')return receiveFeedback(request,env);return env.ASSETS.fetch(request);}};
+// Sunshine Mail signup behind Cloudflare Turnstile. The browser never talks to Kit directly when this is on.
+// Needs TURNSTILE_SECRET and KIT_API_KEY (Cloudflare Pages > Settings > Variables, encrypted) and optional KIT_FORM_ID.
+// On *.pages.dev previews without secrets it runs in test mode: Cloudflare's always-pass test key, and no Kit call.
+const TEST_SECRET='1x0000000000000000000000000000000AA';
+export async function receiveSignup(request,env){
+ if(request.method!=='POST')return json({ok:false,error:'Use the signup form.'},405);
+ const url=new URL(request.url),origin=request.headers.get('Origin');
+ if(origin&&origin!==url.origin)return json({ok:false,error:'Please use the form on this website.'},403);
+ const preview=url.hostname.endsWith('.pages.dev')&&!env.KIT_API_KEY;
+ const secret=env.TURNSTILE_SECRET||(preview?TEST_SECRET:'');
+ if(!secret||(!env.KIT_API_KEY&&!preview))return json({ok:false,error:'not-configured'},503);
+ let body;try{body=await readBody(request);}catch(e){return json({ok:false,error:'We could not read that signup.'},400);}
+ const text=(key,max)=>body&&typeof body[key]==='string'?body[key].trim().slice(0,max):'';
+ if(text('website',100))return json({ok:true});
+ const email=text('email',254).toLowerCase(),first=text('first_name',60).replace(/[<>]/g,'');
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))return json({ok:false,field:'email',error:'That email address doesn’t look quite right. Could you check it?'},400);
+ if(/https?:|www\.|\.(com|ru|xyz|top)\b/i.test(first))return json({ok:true});
+ const token=text('token',2048);if(!token)return json({ok:false,error:'Please wait for the quick spam check, then try again.'},400);
+ try{
+  const form=new FormData();form.append('secret',secret);form.append('response',token);form.append('remoteip',request.headers.get('CF-Connecting-IP')||'');
+  const valid=await (await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify',{method:'POST',body:form,signal:AbortSignal.timeout(8000)})).json();
+  if(!valid.success||(!preview&&(valid.action!=='subscribe'||valid.hostname!==url.hostname)))return json({ok:false,error:'The spam check expired. Please try again.'},403);
+  if(preview)return json({ok:true,test:true});
+  const headers={'Content-Type':'application/json','Accept':'application/json','X-Kit-Api-Key':env.KIT_API_KEY};
+  const made=await fetch('https://api.kit.com/v4/subscribers',{method:'POST',headers,body:JSON.stringify({email_address:email,first_name:first||undefined}),signal:AbortSignal.timeout(8000)});
+  if(!made.ok&&made.status!==200&&made.status!==201)return json({ok:false,error:'Sunshine Mail could not add you just now. Please try again in a minute.'},502);
+  const joined=await fetch(`https://api.kit.com/v4/forms/${env.KIT_FORM_ID||'10182939'}/subscribers`,{method:'POST',headers,body:JSON.stringify({email_address:email,referrer:request.headers.get('Referer')||url.origin}),signal:AbortSignal.timeout(8000)});
+  if(!joined.ok)return json({ok:false,error:'Sunshine Mail could not add you just now. Please try again in a minute.'},502);
+  return json({ok:true});
+ }catch(e){return json({ok:false,error:'Sunshine Mail could not add you just now. Please try again in a minute.'},503);}
+}
+export default {async fetch(request,env){
+ const url=new URL(request.url);
+ if(url.pathname==='/api/feedback')return receiveFeedback(request,env);
+ if(url.pathname==='/api/subscribe')return receiveSignup(request,env);
+ return env.ASSETS.fetch(request);}};

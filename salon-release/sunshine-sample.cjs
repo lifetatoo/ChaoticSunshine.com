@@ -14,7 +14,7 @@ module.exports = function sunshineSample(out) {
   const letter =
     `<article class="ssl-letter" aria-labelledby="ssl-title">` +
     `<div class="ssl-paper">` +
-    `<header class="ssl-mast"><img class="ssl-mast-art" src="assets/sunshine-mail-header-art.webp" alt="" width="2048" height="1024">` +
+    `<header class="ssl-mast"><img class="ssl-mast-art" src="assets/sunshine-mail-header-art.webp" alt="Watercolor Sunshine Mail header with a tall flower and sun" width="2048" height="1024">` +
     `<p class="ssl-brand"><img src="assets/wordmark-opt.webp" alt="Chaotic Sunshine" width="900" height="300"></p>` +
     `<p class="ssl-mast-title" aria-hidden="true"><span>Sunshine Mail</span><span class="ssl-sun">✷</span></p>` +
     `<p class="ssl-issue">${d.issue} · A monthly letter from Amy Grace · ${d.passage}</p>` +
